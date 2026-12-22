@@ -45,7 +45,7 @@
       top: 0;
       left: 0;
       width: 100%;
-      padding: 20px 40px;
+      padding: 16px 40px;
       display: flex;
       justify-content: space-between;
       align-items: center;
@@ -56,13 +56,21 @@
     }
 
     .brand {
-      font-size: 1.3rem;
-      letter-spacing: 0.08em;
-      color: #fff;
+      display: inline-flex;
+      align-items: center;
+      text-decoration: none;
     }
 
-    .brand span {
-      color: var(--accent);
+    .nav-logo {
+      height: 36px;
+      width: auto;
+      display: block;
+      transition: opacity 0.2s ease, transform 0.2s ease;
+    }
+
+    .brand:hover .nav-logo {
+      opacity: 0.85;
+      transform: scale(1.02);
     }
 
     nav a {
@@ -253,7 +261,6 @@
       overflow: hidden;
       cursor: pointer;
       position: relative;
-      group: card;
       aspect-ratio: 16 / 11;
     }
 
@@ -361,7 +368,18 @@
       font-size: 0.95rem;
       color: var(--text-muted);
       line-height: 1.8;
-      margin-bottom: 32px;
+      margin-bottom: 28px;
+    }
+
+    .about-signature {
+      margin-bottom: 28px;
+    }
+
+    .about-signature img {
+      height: 58px;
+      width: auto;
+      display: block;
+      opacity: 0.9;
     }
 
     .badge-bar {
@@ -449,6 +467,17 @@
       text-align: center;
       color: var(--text-muted);
       font-size: 0.85rem;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .footer-logo {
+      height: 28px;
+      width: auto;
+      opacity: 0.85;
+      display: block;
     }
 
     .modal {
@@ -501,7 +530,10 @@
         margin: 0 auto;
       }
       header {
-        padding: 16px 20px;
+        padding: 14px 20px;
+      }
+      .nav-logo {
+        height: 30px;
       }
     }
   </style>
@@ -509,7 +541,9 @@
 <body>
 
   <header>
-    <div class="brand">EMİR AHMED<span>.</span></div>
+    <a href="#" class="brand" aria-label="Emir Ahmed">
+      <img src="images/logo-emir-ahmed.png" alt="Emir Ahmed Logo" class="nav-logo">
+    </a>
     <nav>
       <a href="#galeri">Portfolyo</a>
       <a href="#hakkimda">Hakkımda</a>
@@ -546,6 +580,70 @@
 
   <section class="gallery-section">
     <div class="gallery-grid">
+      <div class="gallery-item" data-cat="futbol" onclick="openModal('images/amf_43.jpg')">
+        <img src="images/amf_43.jpg" alt="Mücadele Anı">
+        <div class="item-overlay">
+          <span class="item-category">Amerikan Futbolu</span>
+          <h4 class="item-title">Mücadele Anı</h4>
+          <span class="item-meta">2026</span>
+        </div>
+      </div>
+      <div class="gallery-item" data-cat="futbol" onclick="openModal('images/amf_44.jpg')">
+        <img src="images/amf_44.jpg" alt="Mücadele Anı">
+        <div class="item-overlay">
+          <span class="item-category">Amerikan Futbolu</span>
+          <h4 class="item-title">Mücadele Anı</h4>
+          <span class="item-meta">2026</span>
+        </div>
+      </div>
+      <div class="gallery-item" data-cat="futbol" onclick="openModal('images/amf_45.jpg')">
+        <img src="images/amf_45.jpg" alt="Mücadele Anı">
+        <div class="item-overlay">
+          <span class="item-category">Amerikan Futbolu</span>
+          <h4 class="item-title">Mücadele Anı</h4>
+          <span class="item-meta">2026</span>
+        </div>
+      </div>
+      <div class="gallery-item" data-cat="futbol" onclick="openModal('images/amf_46.jpg')">
+        <img src="images/amf_46.jpg" alt="Mücadele Anı">
+        <div class="item-overlay">
+          <span class="item-category">Amerikan Futbolu</span>
+          <h4 class="item-title">Mücadele Anı</h4>
+          <span class="item-meta">2026</span>
+        </div>
+      </div>
+      <div class="gallery-item" data-cat="futbol" onclick="openModal('images/amf_47.jpg')">
+        <img src="images/amf_47.jpg" alt="Mücadele Anı">
+        <div class="item-overlay">
+          <span class="item-category">Amerikan Futbolu</span>
+          <h4 class="item-title">Mücadele Anı</h4>
+          <span class="item-meta">2026</span>
+        </div>
+      </div>
+      <div class="gallery-item" data-cat="futbol" onclick="openModal('images/amf_48.jpg')">
+        <img src="images/amf_48.jpg" alt="Mücadele Anı">
+        <div class="item-overlay">
+          <span class="item-category">Amerikan Futbolu</span>
+          <h4 class="item-title">Mücadele Anı</h4>
+          <span class="item-meta">2026</span>
+        </div>
+      </div>
+      <div class="gallery-item" data-cat="futbol" onclick="openModal('images/amf_49.jpg')">
+        <img src="images/amf_49.jpg" alt="Mücadele Anı">
+        <div class="item-overlay">
+          <span class="item-category">Amerikan Futbolu</span>
+          <h4 class="item-title">Mücadele Anı</h4>
+          <span class="item-meta">2026</span>
+        </div>
+      </div>
+      <div class="gallery-item" data-cat="futbol" onclick="openModal('images/amf_50.jpg')">
+        <img src="images/amf_50.jpg" alt="Mücadele Anı">
+        <div class="item-overlay">
+          <span class="item-category">Amerikan Futbolu</span>
+          <h4 class="item-title">Mücadele Anı</h4>
+          <span class="item-meta">2026</span>
+        </div>
+      </div>
       <div class="gallery-item" data-cat="futbol" onclick="openModal('images/amf_40.jpg')">
         <img src="images/amf_40.jpg" alt="Mücadele Anı">
         <div class="item-overlay">
@@ -569,12 +667,6 @@
           <h4 class="item-title">Mücadele Anı</h4>
           <span class="item-meta">2026</span>
         </div>
-      </div>
-      </div>
-      </div>
-      </div>
-      </div>
-      </div>
       </div>
       <div class="gallery-item" data-cat="futbol" onclick="openModal('images/amf_28.jpg')">
         <img src="images/amf_28.jpg" alt="Mücadele Anı">
@@ -749,6 +841,9 @@
         <p class="about-body">
           Bugüne kadar hayatım hep sporla iç içe geçti. Yüzme, tenis, basketbol, futbol ve nihayetinde çizgi oyuncusu olarak sahaya çıktığım Amerikan futbolu... Yıllarca bir sporcu olarak ter dökerek, direkt içinde bulunduğum "an"lar bunlar. Sınırların zorlandığı her yerde, o dinamizmi ve hızı dondurarak hikayeleştirmeyi amaçlıyorum.
         </p>
+        <div class="about-signature">
+          <img src="images/logo-emir-ahmed.png" alt="Emir Ahmed İmza">
+        </div>
         <div class="badge-bar">
           <div class="badge-item">
             <h4>ANKARA</h4>
@@ -780,6 +875,7 @@
   </section>
 
   <footer>
+    <img src="images/logo-emir-ahmed.png" alt="Emir Ahmed" class="footer-logo">
     <p>&copy; 2026 Emir Ahmed. Tüm hakları saklıdır. — emirshoots.com</p>
   </footer>
 
