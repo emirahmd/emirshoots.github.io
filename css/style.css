@@ -2721,8 +2721,11 @@ html[data-theme='dark'] .theme-icon--dark {
 
 .space-intro {
   position: relative;
-  height: 225vh;
-  background: #03040a;
+  height: 185vh;
+  margin-bottom: -120vh;
+  z-index: 4;
+  background: transparent;
+  pointer-events: none;
 }
 
 .space-sticky {
@@ -2731,6 +2734,7 @@ html[data-theme='dark'] .theme-icon--dark {
   width: 100%;
   height: 100vh;
   overflow: hidden;
+  will-change: opacity;
   background: radial-gradient(ellipse at 50% 45%, #0c1022 0%, #050710 52%, #020306 100%);
 }
 
@@ -2842,31 +2846,33 @@ html[data-theme='dark'] .theme-icon--dark {
   z-index: 4;
   pointer-events: none;
   opacity: 0;
-  background: radial-gradient(circle at center, transparent 0%, rgba(7, 10, 18, 0.92) 48%, #020306 78%);
+  background: radial-gradient(circle at center, transparent 34%, rgba(4, 6, 14, 0.82) 68%, #020306 100%);
   transform: scale(0.25);
   will-change: transform, opacity;
 }
 
 /* ==========================================================================
-   Full-Screen 100vw x 100vh Stadium + 45° 3D Camera + 2D 8-Bit Athletes
+   Full-Screen 100vw x 100vh Stadium + 2D 16-Bit Pixel-Art World
    ========================================================================== */
 
 .stadium-stage-section {
   position: relative;
+  z-index: 1;
   width: 100%;
-  height: 100vh;
-  min-height: 580px;
-  overflow: hidden;
-  background: #080a10;
+  height: 160vh;
+  background: #0f1628;
 }
 
 .stadium-full-stage {
-  position: relative;
+  position: sticky;
+  top: 0;
   width: 100%;
-  height: 100%;
+  height: 100vh;
+  min-height: 520px;
   overflow: hidden;
   perspective: 1100px;
   transform-style: preserve-3d;
+  background: #0f1628;
 }
 
 .stadium-bg-layer {
@@ -3173,22 +3179,6 @@ html[data-theme='dark'] .theme-icon--dark {
 }
 
 @media (max-width: 760px) {
-  .space-intro {
-    height: 190vh;
-  }
-
-  .stadium-stage-section {
-    height: 100svh;
-    min-height: 520px;
-  }
-
-  .stadium-fg-camera {
-    width: 186px;
-    height: 142px;
-    left: -12px;
-    bottom: 54px;
-  }
-
   .sport-hotspot {
     padding: 5px 10px 5px 8px;
     font-size: 0.6rem;

@@ -210,14 +210,8 @@
           heroSection ? heroSection.offsetHeight : 680,
           480
         );
-        const p = clamp(scrollY / refHeight, 0, 1);
-        if (p <= 0.002) {
-          heroArena.style.transform = '';
-        } else {
-          const translateY = (p * 26).toFixed(2);
-          const scale = (1 - p * 0.032).toFixed(4);
-          heroArena.style.transform = `translate3d(0, ${translateY}px, 0) scale(${scale})`;
-        }
+        // Keep full-bleed pixel stadium flat and edge-to-edge (no legacy shrink)
+        heroArena.style.transform = '';
       } else if (heroArena) {
         heroArena.style.transform = '';
       }
@@ -2214,6 +2208,7 @@
     // --- SCENE 1: Space Intro (#spaceCanvas) — Balanced Smaller Scale ---
     const initSpaceIntro3D = () => {
       const spaceIntro = document.getElementById('top');
+      const spaceSticky = document.getElementById('spaceSticky');
       const spaceCanvas = document.getElementById('spaceCanvas');
       const spaceHud = document.getElementById('spaceHud');
       const spaceIrisPortal = document.getElementById('spaceIrisPortal');
@@ -2272,9 +2267,9 @@
       starGeo.setAttribute('position', new THREE.BufferAttribute(starPos, 3));
       const starMat = new THREE.PointsMaterial({
         color: 0xe6eeff,
-        size: 0.085,
+        size: 0.052,
         transparent: true,
-        opacity: 0.82,
+        opacity: 0.78,
         sizeAttenuation: true,
       });
       const stars = new THREE.Points(starGeo, starMat);
@@ -2368,12 +2363,27 @@
         }
 
         if (spaceIrisPortal) {
-          if (scrollProg > 0.62) {
-            const p = (scrollProg - 0.62) / 0.38;
-            spaceIrisPortal.style.opacity = Math.min(1, p * 1.35).toFixed(3);
-            spaceIrisPortal.style.transform = `scale(${(0.25 + p * 3.1).toFixed(3)})`;
+          if (scrollProg > 0.56 && scrollProg < 0.99) {
+            const p = (scrollProg - 0.56) / 0.43;
+            spaceIrisPortal.style.opacity = Math.min(1, p * 1.4).toFixed(3);
+            spaceIrisPortal.style.transform = `scale(${(0.28 + p * 3.2).toFixed(3)})`;
           } else {
             spaceIrisPortal.style.opacity = '0';
+          }
+        }
+
+        // Seamless sticky crossfade directly through the lens into the already-pinned stadium
+        if (spaceSticky) {
+          if (scrollProg <= 0.77) {
+            spaceSticky.style.opacity = '1';
+            spaceSticky.style.visibility = 'visible';
+          } else if (scrollProg < 0.995) {
+            const fade = clamp(1 - (scrollProg - 0.77) / 0.22, 0, 1);
+            spaceSticky.style.opacity = fade.toFixed(3);
+            spaceSticky.style.visibility = 'visible';
+          } else {
+            spaceSticky.style.opacity = '0';
+            spaceSticky.style.visibility = 'hidden';
           }
         }
 
@@ -2475,8 +2485,9 @@
       let W = 480;
       let H = 270;
       const resizeCanvas = () => {
-        const vw = Math.max(stageSection.clientWidth || window.innerWidth, 320);
-        const vh = Math.max(stageSection.clientHeight || window.innerHeight, 320);
+        const box = fullStage || stageSection;
+        const vw = Math.max(box.clientWidth || window.innerWidth, 320);
+        const vh = Math.max(box.clientHeight || window.innerHeight, 320);
         const pxScale = vw < 640 ? 2 : 3;
         W = Math.max(160, Math.round(vw / pxScale));
         H = Math.max(160, Math.round(vh / pxScale));
@@ -2487,17 +2498,15 @@
       resizeCanvas();
       window.addEventListener('resize', resizeCanvas, { passive: true });
 
-      let inView = false;
+      let inView = true;
       if ('IntersectionObserver' in window) {
         const io = new IntersectionObserver(
           (entries) => {
             inView = entries[0]?.isIntersecting ?? false;
           },
-          { threshold: 0.02 }
+          { rootMargin: '900px 0px', threshold: 0.01 }
         );
         io.observe(stageSection);
-      } else {
-        inView = true;
       }
 
       let pointerX = 0;
@@ -2889,11 +2898,7 @@
       let frame = 0;
       let lastTime = 0;
 
-      const render = (now) => {
-        window.requestAnimationFrame(render);
-        if (!inView || prefersReducedMotion()) return;
-        if (now - lastTime < 33) return;
-        lastTime = now;
+      const drawStep = () => {
         frame++;
         const t = frame * 0.05;
 
@@ -3016,6 +3021,17 @@
 
         // --- 7. FOREGROUND 45° 2D 16-BIT PIXEL CAMERA (bottom-left) ---
         drawForeground16BitCamera(curPx, curPy);
+      };
+
+      // Paint initial frame synchronously so stadium is never blank during scroll crossfade
+      drawStep();
+
+      const render = (now) => {
+        window.requestAnimationFrame(render);
+        if (!inView || prefersReducedMotion()) return;
+        if (now - lastTime < 33) return;
+        lastTime = now;
+        drawStep();
       };
 
       window.requestAnimationFrame(render);
