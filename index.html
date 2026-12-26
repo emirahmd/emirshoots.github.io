@@ -1,20 +1,18 @@
 <!DOCTYPE html>
-<html lang="tr" data-theme="light">
+<html lang="tr" data-theme="dark">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#f5f5f7">
+  <meta name="theme-color" content="#090a0d">
   <script>
     (function () {
       try {
-        var saved = localStorage.getItem('emirshoots-theme');
-        var theme = (saved === 'dark' || saved === 'light') ? saved : 'light';
-        document.documentElement.setAttribute('data-theme', theme);
-        var meta = document.querySelector('meta[name="theme-color"]');
-        if (meta) meta.setAttribute('content', theme === 'dark' ? '#07080c' : '#f5f5f7');
-      } catch (e) {
-        document.documentElement.setAttribute('data-theme', 'light');
-      }
+        var saved = localStorage.getItem("emirshoots-theme");
+        var theme = (saved === "light" || saved === "dark") ? saved : "dark";
+        document.documentElement.setAttribute("data-theme", theme);
+        var meta = document.querySelector("meta[name=\"theme-color\"]");
+        if (meta) meta.setAttribute("content", theme === "light" ? "#f6f6f4" : "#090a0d");
+      } catch (e) {}
     })();
   </script>
   <title>Emir Ahmed | Ankara Spor Fotoğrafçısı — Spor &amp; Aksiyon Portfolyosu</title>
@@ -28,18 +26,17 @@
   <meta property="og:title" content="Emir Ahmed | Ankara Spor Fotoğrafçısı — Spor &amp; Aksiyon Portfolyosu">
   <meta property="og:description" content="Sahadaki son saniye sayısından asfalttaki lastik dumanına kadar; geri gelmeyecek o saf enerjinin ve adrenalin anının peşindeyim.">
   <meta property="og:url" content="https://emirshoots.com/">
-  <meta property="og:image" content="https://emirshoots.com/images/drift_05.jpg">
+  <meta property="og:image" content="https://emirshoots.com/images/cankiri-tuzfest-drift-therapy-16-08-2026/drift_6.jpg">
 
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Emir Ahmed | Ankara Spor Fotoğrafçısı">
   <meta name="twitter:description" content="Ankara merkezli spor ve aksiyon fotoğrafçısı — Amerikan futbolu, motor sporları, havacılık ve salon sporları portfolyosu.">
-  <meta name="twitter:image" content="https://emirshoots.com/images/drift_05.jpg">
+  <meta name="twitter:image" content="https://emirshoots.com/images/cankiri-tuzfest-drift-therapy-16-08-2026/drift_6.jpg">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,700;0,800;1,700;1,800&family=IBM+Plex+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
-  <script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js" defer></script>
   <script src="js/main.js" defer></script>
 
   <script type="application/ld+json">
@@ -49,7 +46,7 @@
     "name": "Emir Ahmed — Ankara Spor Fotoğrafçısı",
     "alternateName": "emirshoots",
     "url": "https://emirshoots.com/",
-    "image": "https://emirshoots.com/images/drift_05.jpg",
+    "image": "https://emirshoots.com/images/cankiri-tuzfest-drift-therapy-16-08-2026/drift_6.jpg",
     "description": "Ankara merkezli spor ve aksiyon fotoğrafçısı. Amerikan futbolu, motor sporları, drift, havacılık, futbol, basketbol ve voleybol maç ve organizasyon çekimleri.",
     "areaServed": "Ankara, Türkiye",
     "address": {
@@ -78,43 +75,23 @@
   <header class="topbar" id="topbar">
     <div class="topbar-inner">
       <div class="topbar-left">
-        <nav class="nav-group nav-group--left" aria-label="Birincil menü">
-          <a href="#sporlar" class="nav-item" data-fpv-link>Çektiğim Sporlar</a>
-          <a href="#galeri" class="nav-item" data-fpv-link>Portfolyo</a>
-        </nav>
+        <a href="#galeri" class="nav-link">Portfolyo</a>
+        <a href="#hakkimda" class="nav-link">Hakkımda</a>
       </div>
 
       <div class="topbar-center">
         <a href="#top" class="logo-link" aria-label="Emir Ahmed Ana Sayfa">
-          <span class="logo-crop logo-crop--hero-nav">
-            <img src="images/logo-light-hq.png" alt="Emir Ahmed" class="logo-img logo-img--light">
-            <img src="images/logo-dark-hq.png" alt="Emir Ahmed" class="logo-img logo-img--dark">
-          </span>
+          <img src="images/logo-light-hq.png" alt="Emir Ahmed" class="logo-img logo-img--light">
+          <img src="images/logo-dark-hq.png" alt="Emir Ahmed" class="logo-img logo-img--dark">
         </a>
       </div>
 
       <div class="topbar-right">
-        <nav class="nav-group nav-group--right" aria-label="İkincil menü">
-          <a href="#hakkimda" class="nav-item" data-fpv-link>Hakkımda</a>
-          <a href="#iletisim" class="nav-item nav-item--cta" data-fpv-link>İletişim</a>
-        </nav>
-
-        <button class="sound-switch" id="soundToggle" type="button" aria-label="Stadyum ambiyans sesini aç" aria-pressed="false" title="Stadyum Sesini Aç / Kapat" hidden>
-          <svg class="sound-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
-            <path class="sound-wave sound-wave--1" d="M15.54 8.46a5 5 0 0 1 0 7.07"></path>
-            <path class="sound-wave sound-wave--2" d="M19.07 4.93a10 10 0 0 1 0 14.14"></path>
-            <line class="sound-mute-x" x1="22" y1="9" x2="16" y2="15"></line>
-            <line class="sound-mute-x" x1="16" y1="9" x2="22" y2="15"></line>
-          </svg>
+        <a href="#iletisim" class="nav-cta">İletişim</a>
+        <button class="theme-btn" id="themeToggle" type="button" aria-label="Tema Değiştir" title="Tema Değiştir">
+          <span class="theme-icon--sun" aria-hidden="true">☀</span>
+          <span class="theme-icon--moon" aria-hidden="true">☾</span>
         </button>
-
-        <button class="theme-switch" id="themeToggle" type="button" aria-label="Açık / Koyu Tema Değiştir" title="Tema Değiştir">
-          <span class="theme-icon theme-icon--light" aria-hidden="true">☀</span>
-          <span class="theme-icon theme-icon--dark" aria-hidden="true">☾</span>
-          <span class="theme-thumb" aria-hidden="true"></span>
-        </button>
-
         <button class="burger" id="burgerBtn" type="button" aria-label="Menüyü aç" aria-expanded="false" aria-controls="mobileMenu">
           <span></span>
           <span></span>
@@ -124,141 +101,63 @@
   </header>
 
   <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
-    <nav class="mobile-menu-nav" aria-label="Mobil menü">
-      <a href="#sporlar" class="mobile-menu-link">Çektiğim Sporlar</a>
-      <a href="#galeri" class="mobile-menu-link">Portfolyo</a>
-      <a href="#hakkimda" class="mobile-menu-link">Hakkımda</a>
-      <a href="#iletisim" class="mobile-menu-link">İletişim</a>
+    <nav class="mobile-nav" aria-label="Mobil menü">
+      <a href="#galeri">Portfolyo</a>
+      <a href="#hakkimda">Hakkımda</a>
+      <a href="#markalar">Markalar</a>
+      <a href="#iletisim">İletişim</a>
     </nav>
-    <p class="mobile-menu-foot">emirshoots.com &middot; Ankara</p>
+    <p class="mobile-foot">emirshoots.com &middot; Ankara</p>
   </div>
 
   <main>
-    <!-- 1. SPACE INTRO: 3D CANON EOS R6 MARK II + WHITE 70-200mm f/2.8 L (Three.js) -->
-    <section class="space-intro" id="top" aria-label="Giriş Sahnesi">
-      <div class="space-sticky" id="spaceSticky">
-        <canvas class="space-canvas" id="spaceCanvas" aria-hidden="true"></canvas>
+    <!-- FULL-BLEED PHOTOGRAPHY HERO -->
+    <section class="hero" id="top">
+      <div class="hero-slides" aria-hidden="true">
+        <img src="images/cankiri-tuzfest-drift-therapy-16-08-2026/drift_6.jpg" alt="" class="hero-slide is-active" data-caption="Çankırı Tuzfest Drift Therapy · 16.08.2026" fetchpriority="high">
+        <img src="images/thk-anka-vs-esogu-silverbacks-05-12-2026/amf_44.jpg" alt="" class="hero-slide" data-caption="THK Anka vs ESOGÜ Silverbacks · 05.12.2026" loading="lazy">
+        <img src="images/SHG%20Airshow%202026/air_01.jpg" alt="" class="hero-slide" data-caption="SHG Airshow · 2026" loading="lazy">
+        <img src="images/Hacettepe%20Red%20Deers%20vs%20Gazi%20Warriors%2028.03.2026/amf_01.jpg" alt="" class="hero-slide" data-caption="Hacettepe Red Deers vs Gazi Warriors · 28.03.2026" loading="lazy">
+      </div>
+      <div class="hero-scrim" aria-hidden="true"></div>
 
-        <div class="space-hud" id="spaceHud">
-          <div class="space-hud-top">
-            <span class="ankara-pill ankara-pill--space">ANKARA SPOR FOTOĞRAFÇISI</span>
-            <h1 class="space-headline">HIZI DONDUR. <span>MÜCADELEYİ HİSSET.</span></h1>
-          </div>
-
-          <div class="space-hud-bottom">
-            <p class="space-sub">
+      <div class="wrap hero-content">
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <span class="hero-eyebrow">Ankara Spor Fotoğrafçısı</span>
+            <h1 class="hero-title">Hızı Dondur.<br><span>Mücadeleyi Hisset.</span></h1>
+            <p class="hero-desc">
               Sahadaki son saniye sayısından asfalttaki lastik dumanına kadar; geri gelmeyecek o saf enerjinin ve adrenalin anının peşindeyim.
             </p>
-            <div class="space-scroll-cue">
-              <span class="space-scroll-line" aria-hidden="true"></span>
-              <span>LENSİN İÇİNE GİRMEK İÇİN KAYDIR</span>
+            <div class="hero-actions">
+              <a href="#galeri" class="btn-primary">Portfolyoyu İncele &darr;</a>
+              <a href="#iletisim" class="btn-ghost">Çekim Talebi</a>
+            </div>
+          </div>
+
+          <div class="hero-controls">
+            <span class="hero-caption" id="heroCaption">Çankırı Tuzfest Drift Therapy · 16.08.2026</span>
+            <div class="hero-dots" role="group" aria-label="Vitrin fotoğrafları">
+              <button type="button" class="hero-dot is-active" aria-label="Görsel 1"></button>
+              <button type="button" class="hero-dot" aria-label="Görsel 2"></button>
+              <button type="button" class="hero-dot" aria-label="Görsel 3"></button>
+              <button type="button" class="hero-dot" aria-label="Görsel 4"></button>
             </div>
           </div>
         </div>
-
-        <div class="space-iris-portal" id="spaceIrisPortal" aria-hidden="true"></div>
       </div>
     </section>
 
-    <!-- 2. FULL-SCREEN 100vw x 100vh UNIFIED 2D 16-BIT PIXEL-ART STADIUM -->
-    <section class="stadium-stage-section" id="stadiumSection" aria-label="İnteraktif 16-Bit Stadyum Sahnesi">
-      <div class="stadium-full-stage" id="heroArena">
-        <div class="stadium-bg-layer" id="stadiumBgLayer">
-          <canvas class="pixel-sports-canvas" id="pixelSportsCanvas" aria-hidden="true"></canvas>
-
-          <div class="stadium-hitboxes">
-            <button class="sport-hotspot" type="button" data-dolly-sport="air" style="--hx: 50%; --hy: 11%;" aria-label="Havacılık çekimlerine geç">
-              <span class="hotspot-dot" aria-hidden="true"></span>
-              <span class="hotspot-label">Havacılık</span>
-            </button>
-
-            <button class="sport-hotspot sport-hotspot--upcoming" type="button" data-dolly-sport="voleybol" style="--hx: 77%; --hy: 41%;" aria-label="Voleybol çekim talebi için iletişime geç">
-              <span class="hotspot-dot" aria-hidden="true"></span>
-              <span class="hotspot-label">Voleybol</span>
-            </button>
-
-            <button class="sport-hotspot" type="button" data-dolly-sport="futbol" style="--hx: 43%; --hy: 46%;" aria-label="Amerikan Futbolu çekimlerine geç">
-              <span class="hotspot-dot" aria-hidden="true"></span>
-              <span class="hotspot-label">Amerikan Futbolu</span>
-            </button>
-
-            <button class="sport-hotspot" type="button" data-dolly-sport="drift" style="--hx: 18%; --hy: 55%;" aria-label="Motor Sporları çekimlerine geç">
-              <span class="hotspot-dot" aria-hidden="true"></span>
-              <span class="hotspot-label">Motor Sporları</span>
-            </button>
-
-            <button class="sport-hotspot sport-hotspot--upcoming" type="button" data-dolly-sport="soccer" style="--hx: 64%; --hy: 65%;" aria-label="Futbol çekim talebi için iletişime geç">
-              <span class="hotspot-dot" aria-hidden="true"></span>
-              <span class="hotspot-label">Futbol</span>
-            </button>
-
-            <button class="sport-hotspot sport-hotspot--upcoming" type="button" data-dolly-sport="basketbol" style="--hx: 87%; --hy: 60%;" aria-label="Basketbol çekim talebi için iletişime geç">
-              <span class="hotspot-dot" aria-hidden="true"></span>
-              <span class="hotspot-label">Basketbol</span>
-            </button>
-          </div>
-        </div>
-
-        <div class="stadium-stage-bar">
-          <span class="stadium-stage-hint">İlgilendiğin branşa tıklayarak ilgili çekimlere doğrudan göz atabilirsin.</span>
-        </div>
-      </div>
-    </section>
-
-    <section class="disciplines" id="sporlar">
+    <!-- CURATED PORTFOLIO GALLERY -->
+    <section class="portfolio" id="galeri">
       <div class="wrap">
-        <div class="section-header" data-reveal="up">
-          <div class="section-header-main">
-            <span class="kicker">DİSİPLİNLER</span>
-            <h2 class="section-h2">Çektiğim Sporlar</h2>
-          </div>
-          <p class="section-note">Saha içi aksiyon, salon dinamizmi ve yüksek hız gerektiren tüm branşlarda editoryal çekim.</p>
-        </div>
-
-        <div class="sport-cards" data-reveal="up">
-          <button type="button" class="sport-card sport-card--archive" data-jump-filter="futbol">
-            <h3 class="sc-name">Amerikan Futbolu</h3>
-            <span class="sc-action">Keşfet &rarr;</span>
-          </button>
-
-          <button type="button" class="sport-card sport-card--archive" data-jump-filter="drift">
-            <h3 class="sc-name">Motor Sporları</h3>
-            <span class="sc-action">Keşfet &rarr;</span>
-          </button>
-
-          <button type="button" class="sport-card sport-card--archive" data-jump-filter="air">
-            <h3 class="sc-name">Havacılık</h3>
-            <span class="sc-action">Keşfet &rarr;</span>
-          </button>
-
-          <a href="#iletisim" class="sport-card sport-card--booking" data-fpv-link>
-            <h3 class="sc-name">Futbol</h3>
-            <span class="sc-action">İletişime Geç &nearr;</span>
-          </a>
-
-          <a href="#iletisim" class="sport-card sport-card--booking" data-fpv-link>
-            <h3 class="sc-name">Basketbol</h3>
-            <span class="sc-action">İletişime Geç &nearr;</span>
-          </a>
-
-          <a href="#iletisim" class="sport-card sport-card--booking" data-fpv-link>
-            <h3 class="sc-name">Voleybol</h3>
-            <span class="sc-action">İletişime Geç &nearr;</span>
-          </a>
-        </div>
-      </div>
-    </section>
-
-    <section class="exhibition" id="galeri">
-      <div class="wrap">
-        <div class="exhibition-head" data-reveal="up">
-          <div class="exhibition-title-group">
-            <span class="kicker">SEÇKİ ARŞİV</span>
+        <div class="section-head" data-reveal>
+          <div>
+            <span class="kicker">Seçki Arşiv</span>
             <h2 class="section-h2">Portfolyo</h2>
           </div>
 
           <div class="filter-tabs" id="filterTabs" role="tablist" aria-label="Portfolyo kategorileri">
-            <span class="tab-pill" id="tabPill" aria-hidden="true"></span>
             <button type="button" class="tab-btn is-active" data-filter="all" role="tab" aria-selected="true">Tüm Çalışmalar</button>
             <button type="button" class="tab-btn" data-filter="futbol" role="tab" aria-selected="false">Amerikan Futbolu</button>
             <button type="button" class="tab-btn" data-filter="drift" role="tab" aria-selected="false">Motor Sporları</button>
@@ -266,355 +165,353 @@
           </div>
         </div>
 
-        <div class="fpv-stage" id="fpvStage">
-          <div class="contact-sheet" id="contactSheet">
-            <article class="frame" data-cat="futbol" data-index="0" data-src="images/thk-anka-vs-esogu-silverbacks-05-12-2026/amf_43.jpg" data-title="THK Anka vs ESOGÜ Silverbacks" data-meta="05.12.2026" tabindex="0" role="button" aria-label="THK Anka vs ESOGÜ Silverbacks — 05.12.2026">
-              <div class="frame-img-wrap">
-                <img src="images/thk-anka-vs-esogu-silverbacks-05-12-2026/amf_43.jpg" alt="THK Anka vs ESOGÜ Silverbacks" loading="lazy" decoding="async">
-              </div>
-              <div class="frame-info">
-                <h3 class="frame-title">THK Anka vs ESOGÜ Silverbacks</h3>
-                <span class="frame-meta">05.12.2026</span>
-              </div>
-            </article>
+        <div class="contact-sheet" id="contactSheet">
+          <article class="frame" data-cat="drift" data-src="images/cankiri-tuzfest-drift-therapy-16-08-2026/drift_6.jpg" data-title="Çankırı Tuzfest Drift Therapy" data-meta="16.08.2026" tabindex="0" role="button" aria-label="Çankırı Tuzfest Drift Therapy — 16.08.2026">
+            <div class="frame-img-wrap">
+              <img src="images/cankiri-tuzfest-drift-therapy-16-08-2026/drift_6.jpg" alt="Çankırı Tuzfest Drift Therapy" loading="lazy" decoding="async">
+            </div>
+            <div class="frame-info">
+              <h3 class="frame-title">Çankırı Tuzfest Drift Therapy</h3>
+              <span class="frame-meta">16.08.2026</span>
+            </div>
+          </article>
 
-            <article class="frame" data-cat="futbol" data-index="1" data-src="images/thk-anka-vs-esogu-silverbacks-05-12-2026/amf_44.jpg" data-title="THK Anka vs ESOGÜ Silverbacks" data-meta="05.12.2026" tabindex="0" role="button" aria-label="THK Anka vs ESOGÜ Silverbacks — 05.12.2026">
-              <div class="frame-img-wrap">
-                <img src="images/thk-anka-vs-esogu-silverbacks-05-12-2026/amf_44.jpg" alt="THK Anka vs ESOGÜ Silverbacks" loading="lazy" decoding="async">
-              </div>
-              <div class="frame-info">
-                <h3 class="frame-title">THK Anka vs ESOGÜ Silverbacks</h3>
-                <span class="frame-meta">05.12.2026</span>
-              </div>
-            </article>
+          <article class="frame" data-cat="futbol" data-src="images/thk-anka-vs-esogu-silverbacks-05-12-2026/amf_44.jpg" data-title="THK Anka vs ESOGÜ Silverbacks" data-meta="05.12.2026" tabindex="0" role="button" aria-label="THK Anka vs ESOGÜ Silverbacks — 05.12.2026">
+            <div class="frame-img-wrap">
+              <img src="images/thk-anka-vs-esogu-silverbacks-05-12-2026/amf_44.jpg" alt="THK Anka vs ESOGÜ Silverbacks" loading="lazy" decoding="async">
+            </div>
+            <div class="frame-info">
+              <h3 class="frame-title">THK Anka vs ESOGÜ Silverbacks</h3>
+              <span class="frame-meta">05.12.2026</span>
+            </div>
+          </article>
 
-            <article class="frame" data-cat="futbol" data-index="2" data-src="images/thk-anka-vs-esogu-silverbacks-05-12-2026/amf_45.jpg" data-title="THK Anka vs ESOGÜ Silverbacks" data-meta="05.12.2026" tabindex="0" role="button" aria-label="THK Anka vs ESOGÜ Silverbacks — 05.12.2026">
-              <div class="frame-img-wrap">
-                <img src="images/thk-anka-vs-esogu-silverbacks-05-12-2026/amf_45.jpg" alt="THK Anka vs ESOGÜ Silverbacks" loading="lazy" decoding="async">
-              </div>
-              <div class="frame-info">
-                <h3 class="frame-title">THK Anka vs ESOGÜ Silverbacks</h3>
-                <span class="frame-meta">05.12.2026</span>
-              </div>
-            </article>
+          <article class="frame" data-cat="air" data-src="images/SHG%20Airshow%202026/air_01.jpg" data-title="SHG Airshow" data-meta="2026" tabindex="0" role="button" aria-label="SHG Airshow — 2026">
+            <div class="frame-img-wrap">
+              <img src="images/SHG%20Airshow%202026/air_01.jpg" alt="SHG Airshow" loading="lazy" decoding="async">
+            </div>
+            <div class="frame-info">
+              <h3 class="frame-title">SHG Airshow</h3>
+              <span class="frame-meta">2026</span>
+            </div>
+          </article>
 
-            <article class="frame" data-cat="futbol" data-index="3" data-src="images/thk-anka-vs-esogu-silverbacks-05-12-2026/amf_46.jpg" data-title="THK Anka vs ESOGÜ Silverbacks" data-meta="05.12.2026" tabindex="0" role="button" aria-label="THK Anka vs ESOGÜ Silverbacks — 05.12.2026">
-              <div class="frame-img-wrap">
-                <img src="images/thk-anka-vs-esogu-silverbacks-05-12-2026/amf_46.jpg" alt="THK Anka vs ESOGÜ Silverbacks" loading="lazy" decoding="async">
-              </div>
-              <div class="frame-info">
-                <h3 class="frame-title">THK Anka vs ESOGÜ Silverbacks</h3>
-                <span class="frame-meta">05.12.2026</span>
-              </div>
-            </article>
+          <article class="frame" data-cat="futbol" data-src="images/Hacettepe%20Red%20Deers%20vs%20Gazi%20Warriors%2028.03.2026/amf_01.jpg" data-title="Hacettepe Red Deers vs Gazi Warriors" data-meta="28.03.2026" tabindex="0" role="button" aria-label="Hacettepe Red Deers vs Gazi Warriors — 28.03.2026">
+            <div class="frame-img-wrap">
+              <img src="images/Hacettepe%20Red%20Deers%20vs%20Gazi%20Warriors%2028.03.2026/amf_01.jpg" alt="Hacettepe Red Deers vs Gazi Warriors" loading="lazy" decoding="async">
+            </div>
+            <div class="frame-info">
+              <h3 class="frame-title">Hacettepe Red Deers vs Gazi Warriors</h3>
+              <span class="frame-meta">28.03.2026</span>
+            </div>
+          </article>
 
-            <article class="frame" data-cat="futbol" data-index="4" data-src="images/thk-anka-vs-esogu-silverbacks-05-12-2026/amf_47.jpg" data-title="THK Anka vs ESOGÜ Silverbacks" data-meta="05.12.2026" tabindex="0" role="button" aria-label="THK Anka vs ESOGÜ Silverbacks — 05.12.2026">
-              <div class="frame-img-wrap">
-                <img src="images/thk-anka-vs-esogu-silverbacks-05-12-2026/amf_47.jpg" alt="THK Anka vs ESOGÜ Silverbacks" loading="lazy" decoding="async">
-              </div>
-              <div class="frame-info">
-                <h3 class="frame-title">THK Anka vs ESOGÜ Silverbacks</h3>
-                <span class="frame-meta">05.12.2026</span>
-              </div>
-            </article>
+          <article class="frame" data-cat="drift" data-src="images/cankiri-tuzfest-drift-therapy-16-08-2026/drift_7.jpg" data-title="Çankırı Tuzfest Drift Therapy" data-meta="16.08.2026" tabindex="0" role="button" aria-label="Çankırı Tuzfest Drift Therapy — 16.08.2026">
+            <div class="frame-img-wrap">
+              <img src="images/cankiri-tuzfest-drift-therapy-16-08-2026/drift_7.jpg" alt="Çankırı Tuzfest Drift Therapy" loading="lazy" decoding="async">
+            </div>
+            <div class="frame-info">
+              <h3 class="frame-title">Çankırı Tuzfest Drift Therapy</h3>
+              <span class="frame-meta">16.08.2026</span>
+            </div>
+          </article>
 
-            <article class="frame" data-cat="futbol" data-index="5" data-src="images/thk-anka-vs-esogu-silverbacks-05-12-2026/amf_48.jpg" data-title="THK Anka vs ESOGÜ Silverbacks" data-meta="05.12.2026" tabindex="0" role="button" aria-label="THK Anka vs ESOGÜ Silverbacks — 05.12.2026">
-              <div class="frame-img-wrap">
-                <img src="images/thk-anka-vs-esogu-silverbacks-05-12-2026/amf_48.jpg" alt="THK Anka vs ESOGÜ Silverbacks" loading="lazy" decoding="async">
-              </div>
-              <div class="frame-info">
-                <h3 class="frame-title">THK Anka vs ESOGÜ Silverbacks</h3>
-                <span class="frame-meta">05.12.2026</span>
-              </div>
-            </article>
+          <article class="frame" data-cat="air" data-src="images/SHG%20Airshow%202026/air_02.jpg" data-title="SHG Airshow" data-meta="2026" tabindex="0" role="button" aria-label="SHG Airshow — 2026">
+            <div class="frame-img-wrap">
+              <img src="images/SHG%20Airshow%202026/air_02.jpg" alt="SHG Airshow" loading="lazy" decoding="async">
+            </div>
+            <div class="frame-info">
+              <h3 class="frame-title">SHG Airshow</h3>
+              <span class="frame-meta">2026</span>
+            </div>
+          </article>
 
-            <article class="frame" data-cat="futbol" data-index="6" data-src="images/thk-anka-vs-esogu-silverbacks-05-12-2026/amf_49.jpg" data-title="THK Anka vs ESOGÜ Silverbacks" data-meta="05.12.2026" tabindex="0" role="button" aria-label="THK Anka vs ESOGÜ Silverbacks — 05.12.2026">
-              <div class="frame-img-wrap">
-                <img src="images/thk-anka-vs-esogu-silverbacks-05-12-2026/amf_49.jpg" alt="THK Anka vs ESOGÜ Silverbacks" loading="lazy" decoding="async">
-              </div>
-              <div class="frame-info">
-                <h3 class="frame-title">THK Anka vs ESOGÜ Silverbacks</h3>
-                <span class="frame-meta">05.12.2026</span>
-              </div>
-            </article>
+          <article class="frame" data-cat="futbol" data-src="images/thk-anka-vs-esogu-silverbacks-05-12-2026/amf_48.jpg" data-title="THK Anka vs ESOGÜ Silverbacks" data-meta="05.12.2026" tabindex="0" role="button" aria-label="THK Anka vs ESOGÜ Silverbacks — 05.12.2026">
+            <div class="frame-img-wrap">
+              <img src="images/thk-anka-vs-esogu-silverbacks-05-12-2026/amf_48.jpg" alt="THK Anka vs ESOGÜ Silverbacks" loading="lazy" decoding="async">
+            </div>
+            <div class="frame-info">
+              <h3 class="frame-title">THK Anka vs ESOGÜ Silverbacks</h3>
+              <span class="frame-meta">05.12.2026</span>
+            </div>
+          </article>
 
-            <article class="frame" data-cat="futbol" data-index="7" data-src="images/thk-anka-vs-esogu-silverbacks-05-12-2026/amf_50.jpg" data-title="THK Anka vs ESOGÜ Silverbacks" data-meta="05.12.2026" tabindex="0" role="button" aria-label="THK Anka vs ESOGÜ Silverbacks — 05.12.2026">
-              <div class="frame-img-wrap">
-                <img src="images/thk-anka-vs-esogu-silverbacks-05-12-2026/amf_50.jpg" alt="THK Anka vs ESOGÜ Silverbacks" loading="lazy" decoding="async">
-              </div>
-              <div class="frame-info">
-                <h3 class="frame-title">THK Anka vs ESOGÜ Silverbacks</h3>
-                <span class="frame-meta">05.12.2026</span>
-              </div>
-            </article>
+          <article class="frame" data-cat="drift" data-src="images/cankiri-tuzfest-drift-therapy-16-08-2026/drift_04.jpg" data-title="Çankırı Tuzfest Drift Therapy" data-meta="16.08.2026" tabindex="0" role="button" aria-label="Çankırı Tuzfest Drift Therapy — 16.08.2026">
+            <div class="frame-img-wrap">
+              <img src="images/cankiri-tuzfest-drift-therapy-16-08-2026/drift_04.jpg" alt="Çankırı Tuzfest Drift Therapy" loading="lazy" decoding="async">
+            </div>
+            <div class="frame-info">
+              <h3 class="frame-title">Çankırı Tuzfest Drift Therapy</h3>
+              <span class="frame-meta">16.08.2026</span>
+            </div>
+          </article>
 
-            <article class="frame" data-cat="futbol" data-index="8" data-src="images/THK%20Anka%20Antrenmanlar%C4%B1/amf_40.jpg" data-title="THK Anka Antrenmanları" data-meta="" tabindex="0" role="button" aria-label="THK Anka Antrenmanları">
-              <div class="frame-img-wrap">
-                <img src="images/THK%20Anka%20Antrenmanlar%C4%B1/amf_40.jpg" alt="THK Anka Antrenmanları" loading="lazy" decoding="async">
-              </div>
-              <div class="frame-info">
-                <h3 class="frame-title">THK Anka Antrenmanları</h3>
-                <span class="frame-meta"></span>
-              </div>
-            </article>
+          <article class="frame" data-cat="air" data-src="images/SHG%20Airshow%202026/air_03.jpg" data-title="SHG Airshow" data-meta="2026" tabindex="0" role="button" aria-label="SHG Airshow — 2026">
+            <div class="frame-img-wrap">
+              <img src="images/SHG%20Airshow%202026/air_03.jpg" alt="SHG Airshow" loading="lazy" decoding="async">
+            </div>
+            <div class="frame-info">
+              <h3 class="frame-title">SHG Airshow</h3>
+              <span class="frame-meta">2026</span>
+            </div>
+          </article>
 
-            <article class="frame" data-cat="futbol" data-index="9" data-src="images/THK%20Anka%20Antrenmanlar%C4%B1/amf_41.jpg" data-title="THK Anka Antrenmanları" data-meta="" tabindex="0" role="button" aria-label="THK Anka Antrenmanları">
-              <div class="frame-img-wrap">
-                <img src="images/THK%20Anka%20Antrenmanlar%C4%B1/amf_41.jpg" alt="THK Anka Antrenmanları" loading="lazy" decoding="async">
-              </div>
-              <div class="frame-info">
-                <h3 class="frame-title">THK Anka Antrenmanları</h3>
-                <span class="frame-meta"></span>
-              </div>
-            </article>
+          <article class="frame" data-cat="futbol" data-src="images/thk-anka-vs-esogu-silverbacks-05-12-2026/amf_43.jpg" data-title="THK Anka vs ESOGÜ Silverbacks" data-meta="05.12.2026" tabindex="0" role="button" aria-label="THK Anka vs ESOGÜ Silverbacks — 05.12.2026">
+            <div class="frame-img-wrap">
+              <img src="images/thk-anka-vs-esogu-silverbacks-05-12-2026/amf_43.jpg" alt="THK Anka vs ESOGÜ Silverbacks" loading="lazy" decoding="async">
+            </div>
+            <div class="frame-info">
+              <h3 class="frame-title">THK Anka vs ESOGÜ Silverbacks</h3>
+              <span class="frame-meta">05.12.2026</span>
+            </div>
+          </article>
 
-            <article class="frame" data-cat="futbol" data-index="10" data-src="images/THK%20Anka%20Antrenmanlar%C4%B1/amf_42.jpg" data-title="THK Anka Antrenmanları" data-meta="" tabindex="0" role="button" aria-label="THK Anka Antrenmanları">
-              <div class="frame-img-wrap">
-                <img src="images/THK%20Anka%20Antrenmanlar%C4%B1/amf_42.jpg" alt="THK Anka Antrenmanları" loading="lazy" decoding="async">
-              </div>
-              <div class="frame-info">
-                <h3 class="frame-title">THK Anka Antrenmanları</h3>
-                <span class="frame-meta"></span>
-              </div>
-            </article>
+          <article class="frame" data-cat="drift" data-src="images/cankiri-tuzfest-drift-therapy-16-08-2026/drift_01.jpg" data-title="Çankırı Tuzfest Drift Therapy" data-meta="16.08.2026" tabindex="0" role="button" aria-label="Çankırı Tuzfest Drift Therapy — 16.08.2026">
+            <div class="frame-img-wrap">
+              <img src="images/cankiri-tuzfest-drift-therapy-16-08-2026/drift_01.jpg" alt="Çankırı Tuzfest Drift Therapy" loading="lazy" decoding="async">
+            </div>
+            <div class="frame-info">
+              <h3 class="frame-title">Çankırı Tuzfest Drift Therapy</h3>
+              <span class="frame-meta">16.08.2026</span>
+            </div>
+          </article>
 
-            <article class="frame" data-cat="futbol" data-index="11" data-src="images/THK%20Anka%20Antrenmanlar%C4%B1/amf_28.jpg" data-title="THK Anka Antrenmanları" data-meta="" tabindex="0" role="button" aria-label="THK Anka Antrenmanları">
-              <div class="frame-img-wrap">
-                <img src="images/THK%20Anka%20Antrenmanlar%C4%B1/amf_28.jpg" alt="THK Anka Antrenmanları" loading="lazy" decoding="async">
-              </div>
-              <div class="frame-info">
-                <h3 class="frame-title">THK Anka Antrenmanları</h3>
-                <span class="frame-meta"></span>
-              </div>
-            </article>
+          <article class="frame" data-cat="futbol" data-src="images/thk-anka-vs-esogu-silverbacks-05-12-2026/amf_45.jpg" data-title="THK Anka vs ESOGÜ Silverbacks" data-meta="05.12.2026" tabindex="0" role="button" aria-label="THK Anka vs ESOGÜ Silverbacks — 05.12.2026">
+            <div class="frame-img-wrap">
+              <img src="images/thk-anka-vs-esogu-silverbacks-05-12-2026/amf_45.jpg" alt="THK Anka vs ESOGÜ Silverbacks" loading="lazy" decoding="async">
+            </div>
+            <div class="frame-info">
+              <h3 class="frame-title">THK Anka vs ESOGÜ Silverbacks</h3>
+              <span class="frame-meta">05.12.2026</span>
+            </div>
+          </article>
 
-            <article class="frame" data-cat="futbol" data-index="12" data-src="images/THK%20Anka%20Antrenmanlar%C4%B1/amf_15.jpg" data-title="THK Anka Antrenmanları" data-meta="" tabindex="0" role="button" aria-label="THK Anka Antrenmanları">
-              <div class="frame-img-wrap">
-                <img src="images/THK%20Anka%20Antrenmanlar%C4%B1/amf_15.jpg" alt="THK Anka Antrenmanları" loading="lazy" decoding="async">
-              </div>
-              <div class="frame-info">
-                <h3 class="frame-title">THK Anka Antrenmanları</h3>
-                <span class="frame-meta"></span>
-              </div>
-            </article>
+          <article class="frame" data-cat="futbol" data-src="images/thk-anka-vs-esogu-silverbacks-05-12-2026/amf_46.jpg" data-title="THK Anka vs ESOGÜ Silverbacks" data-meta="05.12.2026" tabindex="0" role="button" aria-label="THK Anka vs ESOGÜ Silverbacks — 05.12.2026">
+            <div class="frame-img-wrap">
+              <img src="images/thk-anka-vs-esogu-silverbacks-05-12-2026/amf_46.jpg" alt="THK Anka vs ESOGÜ Silverbacks" loading="lazy" decoding="async">
+            </div>
+            <div class="frame-info">
+              <h3 class="frame-title">THK Anka vs ESOGÜ Silverbacks</h3>
+              <span class="frame-meta">05.12.2026</span>
+            </div>
+          </article>
 
-            <article class="frame" data-cat="futbol" data-index="13" data-src="images/THK%20Anka%20Antrenmanlar%C4%B1/amf_16.jpg" data-title="THK Anka Antrenmanları" data-meta="" tabindex="0" role="button" aria-label="THK Anka Antrenmanları">
-              <div class="frame-img-wrap">
-                <img src="images/THK%20Anka%20Antrenmanlar%C4%B1/amf_16.jpg" alt="THK Anka Antrenmanları" loading="lazy" decoding="async">
-              </div>
-              <div class="frame-info">
-                <h3 class="frame-title">THK Anka Antrenmanları</h3>
-                <span class="frame-meta"></span>
-              </div>
-            </article>
+          <article class="frame" data-cat="drift" data-src="images/cankiri-tuzfest-drift-therapy-16-08-2026/drift_02.jpg" data-title="Çankırı Tuzfest Drift Therapy" data-meta="16.08.2026" tabindex="0" role="button" aria-label="Çankırı Tuzfest Drift Therapy — 16.08.2026">
+            <div class="frame-img-wrap">
+              <img src="images/cankiri-tuzfest-drift-therapy-16-08-2026/drift_02.jpg" alt="Çankırı Tuzfest Drift Therapy" loading="lazy" decoding="async">
+            </div>
+            <div class="frame-info">
+              <h3 class="frame-title">Çankırı Tuzfest Drift Therapy</h3>
+              <span class="frame-meta">16.08.2026</span>
+            </div>
+          </article>
 
-            <article class="frame" data-cat="futbol" data-index="14" data-src="images/THK%20Anka%20Antrenmanlar%C4%B1/amf_17.jpg" data-title="THK Anka Antrenmanları" data-meta="" tabindex="0" role="button" aria-label="THK Anka Antrenmanları">
-              <div class="frame-img-wrap">
-                <img src="images/THK%20Anka%20Antrenmanlar%C4%B1/amf_17.jpg" alt="THK Anka Antrenmanları" loading="lazy" decoding="async">
-              </div>
-              <div class="frame-info">
-                <h3 class="frame-title">THK Anka Antrenmanları</h3>
-                <span class="frame-meta"></span>
-              </div>
-            </article>
+          <article class="frame" data-cat="futbol" data-src="images/thk-anka-vs-esogu-silverbacks-05-12-2026/amf_47.jpg" data-title="THK Anka vs ESOGÜ Silverbacks" data-meta="05.12.2026" tabindex="0" role="button" aria-label="THK Anka vs ESOGÜ Silverbacks — 05.12.2026">
+            <div class="frame-img-wrap">
+              <img src="images/thk-anka-vs-esogu-silverbacks-05-12-2026/amf_47.jpg" alt="THK Anka vs ESOGÜ Silverbacks" loading="lazy" decoding="async">
+            </div>
+            <div class="frame-info">
+              <h3 class="frame-title">THK Anka vs ESOGÜ Silverbacks</h3>
+              <span class="frame-meta">05.12.2026</span>
+            </div>
+          </article>
 
-            <article class="frame" data-cat="futbol" data-index="15" data-src="images/THK%20Anka%20Antrenmanlar%C4%B1/amf_18.jpg" data-title="THK Anka Antrenmanları" data-meta="" tabindex="0" role="button" aria-label="THK Anka Antrenmanları">
-              <div class="frame-img-wrap">
-                <img src="images/THK%20Anka%20Antrenmanlar%C4%B1/amf_18.jpg" alt="THK Anka Antrenmanları" loading="lazy" decoding="async">
-              </div>
-              <div class="frame-info">
-                <h3 class="frame-title">THK Anka Antrenmanları</h3>
-                <span class="frame-meta"></span>
-              </div>
-            </article>
+          <article class="frame" data-cat="futbol" data-src="images/thk-anka-vs-esogu-silverbacks-05-12-2026/amf_49.jpg" data-title="THK Anka vs ESOGÜ Silverbacks" data-meta="05.12.2026" tabindex="0" role="button" aria-label="THK Anka vs ESOGÜ Silverbacks — 05.12.2026">
+            <div class="frame-img-wrap">
+              <img src="images/thk-anka-vs-esogu-silverbacks-05-12-2026/amf_49.jpg" alt="THK Anka vs ESOGÜ Silverbacks" loading="lazy" decoding="async">
+            </div>
+            <div class="frame-info">
+              <h3 class="frame-title">THK Anka vs ESOGÜ Silverbacks</h3>
+              <span class="frame-meta">05.12.2026</span>
+            </div>
+          </article>
 
-            <article class="frame" data-cat="futbol" data-index="16" data-src="images/THK%20Anka%20Antrenmanlar%C4%B1/amf_19.jpg" data-title="THK Anka Antrenmanları" data-meta="" tabindex="0" role="button" aria-label="THK Anka Antrenmanları">
-              <div class="frame-img-wrap">
-                <img src="images/THK%20Anka%20Antrenmanlar%C4%B1/amf_19.jpg" alt="THK Anka Antrenmanları" loading="lazy" decoding="async">
-              </div>
-              <div class="frame-info">
-                <h3 class="frame-title">THK Anka Antrenmanları</h3>
-                <span class="frame-meta"></span>
-              </div>
-            </article>
+          <article class="frame" data-cat="futbol" data-src="images/thk-anka-vs-esogu-silverbacks-05-12-2026/amf_50.jpg" data-title="THK Anka vs ESOGÜ Silverbacks" data-meta="05.12.2026" tabindex="0" role="button" aria-label="THK Anka vs ESOGÜ Silverbacks — 05.12.2026">
+            <div class="frame-img-wrap">
+              <img src="images/thk-anka-vs-esogu-silverbacks-05-12-2026/amf_50.jpg" alt="THK Anka vs ESOGÜ Silverbacks" loading="lazy" decoding="async">
+            </div>
+            <div class="frame-info">
+              <h3 class="frame-title">THK Anka vs ESOGÜ Silverbacks</h3>
+              <span class="frame-meta">05.12.2026</span>
+            </div>
+          </article>
 
-            <article class="frame" data-cat="futbol" data-index="17" data-src="images/THK%20Anka%20Antrenmanlar%C4%B1/amf_20.jpg" data-title="THK Anka Antrenmanları" data-meta="" tabindex="0" role="button" aria-label="THK Anka Antrenmanları">
-              <div class="frame-img-wrap">
-                <img src="images/THK%20Anka%20Antrenmanlar%C4%B1/amf_20.jpg" alt="THK Anka Antrenmanları" loading="lazy" decoding="async">
-              </div>
-              <div class="frame-info">
-                <h3 class="frame-title">THK Anka Antrenmanları</h3>
-                <span class="frame-meta"></span>
-              </div>
-            </article>
+          <article class="frame" data-cat="futbol" data-src="images/Hacettepe%20Red%20Deers%20vs%20Gazi%20Warriors%2028.03.2026/amf_03.jpg" data-title="Hacettepe Red Deers vs Gazi Warriors" data-meta="28.03.2026" tabindex="0" role="button" aria-label="Hacettepe Red Deers vs Gazi Warriors — 28.03.2026">
+            <div class="frame-img-wrap">
+              <img src="images/Hacettepe%20Red%20Deers%20vs%20Gazi%20Warriors%2028.03.2026/amf_03.jpg" alt="Hacettepe Red Deers vs Gazi Warriors" loading="lazy" decoding="async">
+            </div>
+            <div class="frame-info">
+              <h3 class="frame-title">Hacettepe Red Deers vs Gazi Warriors</h3>
+              <span class="frame-meta">28.03.2026</span>
+            </div>
+          </article>
 
-            <article class="frame frame--wide" data-cat="drift" data-index="18" data-src="images/cankiri-tuzfest-drift-therapy-16-08-2026/drift_6.jpg" data-title="Çankırı Tuzfest Drift Therapy" data-meta="16.08.2026" tabindex="0" role="button" aria-label="Çankırı Tuzfest Drift Therapy — 16.08.2026">
-              <div class="frame-img-wrap">
-                <img src="images/cankiri-tuzfest-drift-therapy-16-08-2026/drift_6.jpg" alt="Çankırı Tuzfest Drift Therapy" loading="lazy" decoding="async">
-              </div>
-              <div class="frame-info">
-                <h3 class="frame-title">Çankırı Tuzfest Drift Therapy</h3>
-                <span class="frame-meta">16.08.2026</span>
-              </div>
-            </article>
+          <article class="frame" data-cat="futbol" data-src="images/Hacettepe%20Red%20Deers%20vs%20Gazi%20Warriors%2028.03.2026/amf_13.jpg" data-title="Hacettepe Red Deers vs Gazi Warriors" data-meta="28.03.2026" tabindex="0" role="button" aria-label="Hacettepe Red Deers vs Gazi Warriors — 28.03.2026">
+            <div class="frame-img-wrap">
+              <img src="images/Hacettepe%20Red%20Deers%20vs%20Gazi%20Warriors%2028.03.2026/amf_13.jpg" alt="Hacettepe Red Deers vs Gazi Warriors" loading="lazy" decoding="async">
+            </div>
+            <div class="frame-info">
+              <h3 class="frame-title">Hacettepe Red Deers vs Gazi Warriors</h3>
+              <span class="frame-meta">28.03.2026</span>
+            </div>
+          </article>
 
-            <article class="frame" data-cat="drift" data-index="19" data-src="images/cankiri-tuzfest-drift-therapy-16-08-2026/drift_7.jpg" data-title="Çankırı Tuzfest Drift Therapy" data-meta="16.08.2026" tabindex="0" role="button" aria-label="Çankırı Tuzfest Drift Therapy — 16.08.2026">
-              <div class="frame-img-wrap">
-                <img src="images/cankiri-tuzfest-drift-therapy-16-08-2026/drift_7.jpg" alt="Çankırı Tuzfest Drift Therapy" loading="lazy" decoding="async">
-              </div>
-              <div class="frame-info">
-                <h3 class="frame-title">Çankırı Tuzfest Drift Therapy</h3>
-                <span class="frame-meta">16.08.2026</span>
-              </div>
-            </article>
+          <article class="frame" data-cat="futbol" data-src="images/Hacettepe%20Red%20Deers%20vs%20Gazi%20Warriors%2028.03.2026/amf_14.jpg" data-title="Hacettepe Red Deers vs Gazi Warriors" data-meta="28.03.2026" tabindex="0" role="button" aria-label="Hacettepe Red Deers vs Gazi Warriors — 28.03.2026">
+            <div class="frame-img-wrap">
+              <img src="images/Hacettepe%20Red%20Deers%20vs%20Gazi%20Warriors%2028.03.2026/amf_14.jpg" alt="Hacettepe Red Deers vs Gazi Warriors" loading="lazy" decoding="async">
+            </div>
+            <div class="frame-info">
+              <h3 class="frame-title">Hacettepe Red Deers vs Gazi Warriors</h3>
+              <span class="frame-meta">28.03.2026</span>
+            </div>
+          </article>
 
-            <article class="frame frame--tall" data-cat="drift" data-index="20" data-src="images/cankiri-tuzfest-drift-therapy-16-08-2026/drift_04.jpg" data-title="Çankırı Tuzfest Drift Therapy" data-meta="16.08.2026" tabindex="0" role="button" aria-label="Çankırı Tuzfest Drift Therapy — 16.08.2026">
-              <div class="frame-img-wrap">
-                <img src="images/cankiri-tuzfest-drift-therapy-16-08-2026/drift_04.jpg" alt="Çankırı Tuzfest Drift Therapy" loading="lazy" decoding="async">
-              </div>
-              <div class="frame-info">
-                <h3 class="frame-title">Çankırı Tuzfest Drift Therapy</h3>
-                <span class="frame-meta">16.08.2026</span>
-              </div>
-            </article>
+          <article class="frame" data-cat="futbol" data-src="images/THK%20Anka%20Antrenmanlar%C4%B1/amf_12.jpg" data-title="THK Anka Antrenmanları" data-meta="" tabindex="0" role="button" aria-label="THK Anka Antrenmanları">
+            <div class="frame-img-wrap">
+              <img src="images/THK%20Anka%20Antrenmanlar%C4%B1/amf_12.jpg" alt="THK Anka Antrenmanları" loading="lazy" decoding="async">
+            </div>
+            <div class="frame-info">
+              <h3 class="frame-title">THK Anka Antrenmanları</h3>
+              <span class="frame-meta"></span>
+            </div>
+          </article>
 
-            <article class="frame frame--wide" data-cat="futbol" data-index="21" data-src="images/Hacettepe%20Red%20Deers%20vs%20Gazi%20Warriors%2028.03.2026/amf_01.jpg" data-title="Hacettepe Red Deers vs Gazi Warriors" data-meta="28.03.2026" tabindex="0" role="button" aria-label="Hacettepe Red Deers vs Gazi Warriors — 28.03.2026">
-              <div class="frame-img-wrap">
-                <img src="images/Hacettepe%20Red%20Deers%20vs%20Gazi%20Warriors%2028.03.2026/amf_01.jpg" alt="Hacettepe Red Deers vs Gazi Warriors" loading="lazy" decoding="async">
-              </div>
-              <div class="frame-info">
-                <h3 class="frame-title">Hacettepe Red Deers vs Gazi Warriors</h3>
-                <span class="frame-meta">28.03.2026</span>
-              </div>
-            </article>
+          <article class="frame" data-cat="futbol" data-src="images/THK%20Anka%20Antrenmanlar%C4%B1/amf_40.jpg" data-title="THK Anka Antrenmanları" data-meta="" tabindex="0" role="button" aria-label="THK Anka Antrenmanları">
+            <div class="frame-img-wrap">
+              <img src="images/THK%20Anka%20Antrenmanlar%C4%B1/amf_40.jpg" alt="THK Anka Antrenmanları" loading="lazy" decoding="async">
+            </div>
+            <div class="frame-info">
+              <h3 class="frame-title">THK Anka Antrenmanları</h3>
+              <span class="frame-meta"></span>
+            </div>
+          </article>
 
-            <article class="frame" data-cat="drift" data-index="22" data-src="images/cankiri-tuzfest-drift-therapy-16-08-2026/drift_01.jpg" data-title="Çankırı Tuzfest Drift Therapy" data-meta="16.08.2026" tabindex="0" role="button" aria-label="Çankırı Tuzfest Drift Therapy — 16.08.2026">
-              <div class="frame-img-wrap">
-                <img src="images/cankiri-tuzfest-drift-therapy-16-08-2026/drift_01.jpg" alt="Çankırı Tuzfest Drift Therapy" loading="lazy" decoding="async">
-              </div>
-              <div class="frame-info">
-                <h3 class="frame-title">Çankırı Tuzfest Drift Therapy</h3>
-                <span class="frame-meta">16.08.2026</span>
-              </div>
-            </article>
+          <article class="frame" data-cat="futbol" data-src="images/THK%20Anka%20Antrenmanlar%C4%B1/amf_41.jpg" data-title="THK Anka Antrenmanları" data-meta="" tabindex="0" role="button" aria-label="THK Anka Antrenmanları">
+            <div class="frame-img-wrap">
+              <img src="images/THK%20Anka%20Antrenmanlar%C4%B1/amf_41.jpg" alt="THK Anka Antrenmanları" loading="lazy" decoding="async">
+            </div>
+            <div class="frame-info">
+              <h3 class="frame-title">THK Anka Antrenmanları</h3>
+              <span class="frame-meta"></span>
+            </div>
+          </article>
 
-            <article class="frame frame--wide" data-cat="air" data-index="23" data-src="images/SHG%20Airshow%202026/air_01.jpg" data-title="SHG Airshow" data-meta="2026" tabindex="0" role="button" aria-label="SHG Airshow — 2026">
-              <div class="frame-img-wrap">
-                <img src="images/SHG%20Airshow%202026/air_01.jpg" alt="SHG Airshow" loading="lazy" decoding="async">
-              </div>
-              <div class="frame-info">
-                <h3 class="frame-title">SHG Airshow</h3>
-                <span class="frame-meta">2026</span>
-              </div>
-            </article>
+          <article class="frame" data-cat="futbol" data-src="images/THK%20Anka%20Antrenmanlar%C4%B1/amf_42.jpg" data-title="THK Anka Antrenmanları" data-meta="" tabindex="0" role="button" aria-label="THK Anka Antrenmanları">
+            <div class="frame-img-wrap">
+              <img src="images/THK%20Anka%20Antrenmanlar%C4%B1/amf_42.jpg" alt="THK Anka Antrenmanları" loading="lazy" decoding="async">
+            </div>
+            <div class="frame-info">
+              <h3 class="frame-title">THK Anka Antrenmanları</h3>
+              <span class="frame-meta"></span>
+            </div>
+          </article>
 
-            <article class="frame" data-cat="futbol" data-index="24" data-src="images/Hacettepe%20Red%20Deers%20vs%20Gazi%20Warriors%2028.03.2026/amf_03.jpg" data-title="Hacettepe Red Deers vs Gazi Warriors" data-meta="28.03.2026" tabindex="0" role="button" aria-label="Hacettepe Red Deers vs Gazi Warriors — 28.03.2026">
-              <div class="frame-img-wrap">
-                <img src="images/Hacettepe%20Red%20Deers%20vs%20Gazi%20Warriors%2028.03.2026/amf_03.jpg" alt="Hacettepe Red Deers vs Gazi Warriors" loading="lazy" decoding="async">
-              </div>
-              <div class="frame-info">
-                <h3 class="frame-title">Hacettepe Red Deers vs Gazi Warriors</h3>
-                <span class="frame-meta">28.03.2026</span>
-              </div>
-            </article>
+          <article class="frame" data-cat="futbol" data-src="images/THK%20Anka%20Antrenmanlar%C4%B1/amf_28.jpg" data-title="THK Anka Antrenmanları" data-meta="" tabindex="0" role="button" aria-label="THK Anka Antrenmanları">
+            <div class="frame-img-wrap">
+              <img src="images/THK%20Anka%20Antrenmanlar%C4%B1/amf_28.jpg" alt="THK Anka Antrenmanları" loading="lazy" decoding="async">
+            </div>
+            <div class="frame-info">
+              <h3 class="frame-title">THK Anka Antrenmanları</h3>
+              <span class="frame-meta"></span>
+            </div>
+          </article>
 
-            <article class="frame" data-cat="drift" data-index="25" data-src="images/cankiri-tuzfest-drift-therapy-16-08-2026/drift_02.jpg" data-title="Çankırı Tuzfest Drift Therapy" data-meta="16.08.2026" tabindex="0" role="button" aria-label="Çankırı Tuzfest Drift Therapy — 16.08.2026">
-              <div class="frame-img-wrap">
-                <img src="images/cankiri-tuzfest-drift-therapy-16-08-2026/drift_02.jpg" alt="Çankırı Tuzfest Drift Therapy" loading="lazy" decoding="async">
-              </div>
-              <div class="frame-info">
-                <h3 class="frame-title">Çankırı Tuzfest Drift Therapy</h3>
-                <span class="frame-meta">16.08.2026</span>
-              </div>
-            </article>
+          <article class="frame" data-cat="futbol" data-src="images/THK%20Anka%20Antrenmanlar%C4%B1/amf_15.jpg" data-title="THK Anka Antrenmanları" data-meta="" tabindex="0" role="button" aria-label="THK Anka Antrenmanları">
+            <div class="frame-img-wrap">
+              <img src="images/THK%20Anka%20Antrenmanlar%C4%B1/amf_15.jpg" alt="THK Anka Antrenmanları" loading="lazy" decoding="async">
+            </div>
+            <div class="frame-info">
+              <h3 class="frame-title">THK Anka Antrenmanları</h3>
+              <span class="frame-meta"></span>
+            </div>
+          </article>
 
-            <article class="frame frame--wide" data-cat="air" data-index="26" data-src="images/SHG%20Airshow%202026/air_02.jpg" data-title="SHG Airshow" data-meta="2026" tabindex="0" role="button" aria-label="SHG Airshow — 2026">
-              <div class="frame-img-wrap">
-                <img src="images/SHG%20Airshow%202026/air_02.jpg" alt="SHG Airshow" loading="lazy" decoding="async">
-              </div>
-              <div class="frame-info">
-                <h3 class="frame-title">SHG Airshow</h3>
-                <span class="frame-meta">2026</span>
-              </div>
-            </article>
+          <article class="frame" data-cat="futbol" data-src="images/THK%20Anka%20Antrenmanlar%C4%B1/amf_16.jpg" data-title="THK Anka Antrenmanları" data-meta="" tabindex="0" role="button" aria-label="THK Anka Antrenmanları">
+            <div class="frame-img-wrap">
+              <img src="images/THK%20Anka%20Antrenmanlar%C4%B1/amf_16.jpg" alt="THK Anka Antrenmanları" loading="lazy" decoding="async">
+            </div>
+            <div class="frame-info">
+              <h3 class="frame-title">THK Anka Antrenmanları</h3>
+              <span class="frame-meta"></span>
+            </div>
+          </article>
 
-            <article class="frame" data-cat="air" data-index="27" data-src="images/SHG%20Airshow%202026/air_03.jpg" data-title="SHG Airshow" data-meta="2026" tabindex="0" role="button" aria-label="SHG Airshow — 2026">
-              <div class="frame-img-wrap">
-                <img src="images/SHG%20Airshow%202026/air_03.jpg" alt="SHG Airshow" loading="lazy" decoding="async">
-              </div>
-              <div class="frame-info">
-                <h3 class="frame-title">SHG Airshow</h3>
-                <span class="frame-meta">2026</span>
-              </div>
-            </article>
+          <article class="frame" data-cat="futbol" data-src="images/THK%20Anka%20Antrenmanlar%C4%B1/amf_17.jpg" data-title="THK Anka Antrenmanları" data-meta="" tabindex="0" role="button" aria-label="THK Anka Antrenmanları">
+            <div class="frame-img-wrap">
+              <img src="images/THK%20Anka%20Antrenmanlar%C4%B1/amf_17.jpg" alt="THK Anka Antrenmanları" loading="lazy" decoding="async">
+            </div>
+            <div class="frame-info">
+              <h3 class="frame-title">THK Anka Antrenmanları</h3>
+              <span class="frame-meta"></span>
+            </div>
+          </article>
 
-            <article class="frame" data-cat="futbol" data-index="28" data-src="images/THK%20Anka%20Antrenmanlar%C4%B1/amf_12.jpg" data-title="THK Anka Antrenmanları" data-meta="" tabindex="0" role="button" aria-label="THK Anka Antrenmanları">
-              <div class="frame-img-wrap">
-                <img src="images/THK%20Anka%20Antrenmanlar%C4%B1/amf_12.jpg" alt="THK Anka Antrenmanları" loading="lazy" decoding="async">
-              </div>
-              <div class="frame-info">
-                <h3 class="frame-title">THK Anka Antrenmanları</h3>
-                <span class="frame-meta"></span>
-              </div>
-            </article>
+          <article class="frame" data-cat="futbol" data-src="images/THK%20Anka%20Antrenmanlar%C4%B1/amf_18.jpg" data-title="THK Anka Antrenmanları" data-meta="" tabindex="0" role="button" aria-label="THK Anka Antrenmanları">
+            <div class="frame-img-wrap">
+              <img src="images/THK%20Anka%20Antrenmanlar%C4%B1/amf_18.jpg" alt="THK Anka Antrenmanları" loading="lazy" decoding="async">
+            </div>
+            <div class="frame-info">
+              <h3 class="frame-title">THK Anka Antrenmanları</h3>
+              <span class="frame-meta"></span>
+            </div>
+          </article>
 
-            <article class="frame" data-cat="futbol" data-index="29" data-src="images/Hacettepe%20Red%20Deers%20vs%20Gazi%20Warriors%2028.03.2026/amf_13.jpg" data-title="Hacettepe Red Deers vs Gazi Warriors" data-meta="28.03.2026" tabindex="0" role="button" aria-label="Hacettepe Red Deers vs Gazi Warriors — 28.03.2026">
-              <div class="frame-img-wrap">
-                <img src="images/Hacettepe%20Red%20Deers%20vs%20Gazi%20Warriors%2028.03.2026/amf_13.jpg" alt="Hacettepe Red Deers vs Gazi Warriors" loading="lazy" decoding="async">
-              </div>
-              <div class="frame-info">
-                <h3 class="frame-title">Hacettepe Red Deers vs Gazi Warriors</h3>
-                <span class="frame-meta">28.03.2026</span>
-              </div>
-            </article>
+          <article class="frame" data-cat="futbol" data-src="images/THK%20Anka%20Antrenmanlar%C4%B1/amf_19.jpg" data-title="THK Anka Antrenmanları" data-meta="" tabindex="0" role="button" aria-label="THK Anka Antrenmanları">
+            <div class="frame-img-wrap">
+              <img src="images/THK%20Anka%20Antrenmanlar%C4%B1/amf_19.jpg" alt="THK Anka Antrenmanları" loading="lazy" decoding="async">
+            </div>
+            <div class="frame-info">
+              <h3 class="frame-title">THK Anka Antrenmanları</h3>
+              <span class="frame-meta"></span>
+            </div>
+          </article>
 
-            <article class="frame" data-cat="futbol" data-index="30" data-src="images/Hacettepe%20Red%20Deers%20vs%20Gazi%20Warriors%2028.03.2026/amf_14.jpg" data-title="Hacettepe Red Deers vs Gazi Warriors" data-meta="28.03.2026" tabindex="0" role="button" aria-label="Hacettepe Red Deers vs Gazi Warriors — 28.03.2026">
-              <div class="frame-img-wrap">
-                <img src="images/Hacettepe%20Red%20Deers%20vs%20Gazi%20Warriors%2028.03.2026/amf_14.jpg" alt="Hacettepe Red Deers vs Gazi Warriors" loading="lazy" decoding="async">
-              </div>
-              <div class="frame-info">
-                <h3 class="frame-title">Hacettepe Red Deers vs Gazi Warriors</h3>
-                <span class="frame-meta">28.03.2026</span>
-              </div>
-            </article>
-          </div>
+          <article class="frame" data-cat="futbol" data-src="images/THK%20Anka%20Antrenmanlar%C4%B1/amf_20.jpg" data-title="THK Anka Antrenmanları" data-meta="" tabindex="0" role="button" aria-label="THK Anka Antrenmanları">
+            <div class="frame-img-wrap">
+              <img src="images/THK%20Anka%20Antrenmanlar%C4%B1/amf_20.jpg" alt="THK Anka Antrenmanları" loading="lazy" decoding="async">
+            </div>
+            <div class="frame-info">
+              <h3 class="frame-title">THK Anka Antrenmanları</h3>
+              <span class="frame-meta"></span>
+            </div>
+          </article>
+        </div>
+
+        <div class="other-sports-note" data-reveal>
+          <span>Talep üzerine çekim yapılan diğer branşlar: <strong>Futbol &middot; Basketbol &middot; Voleybol</strong></span>
+          <a href="#iletisim" class="other-sports-link">Çekim Talebi &rarr;</a>
         </div>
       </div>
     </section>
 
-    <section class="monograph" id="hakkimda">
+    <!-- ABOUT -->
+    <section class="about" id="hakkimda">
       <div class="wrap">
-        <div class="monograph-grid">
-          <figure class="monograph-portrait" data-reveal="up">
-            <img src="images/about.png" alt="Emir Ahmed — Ankara Spor Fotoğrafçısı" loading="lazy" decoding="async">
-            <figcaption>
-              <span>EMİR AHMED</span>
-              <span>ANKARA</span>
-            </figcaption>
-          </figure>
+        <div class="about-grid">
+          <div class="about-photo" data-reveal>
+            <img src="images/about.png" alt="Emir Ahmed — Ankara Spor Fotoğrafçısı" decoding="async">
+          </div>
 
-          <div class="monograph-body" data-reveal="up">
-            <span class="kicker">HAKKIMDA</span>
+          <div class="about-body" data-reveal>
+            <span class="kicker">Hakkımda</span>
             <h2 class="section-h2">Vizyon &amp; Hikaye</h2>
-            <blockquote class="monograph-quote">
+            <blockquote class="about-quote">
               &ldquo;Benim için fotoğraf; bir otomobilin virajdaki keskinliği, bir sporcunun ter damlalarının havada asılı kaldığı saniye ve mücadelenin içindeki saf enerjidir.&rdquo;
             </blockquote>
-            <p class="monograph-text">
+            <p class="about-text">
               Bugüne kadar hayatım hep sporla iç içe geçti. Yüzme, tenis, basketbol, futbol ve nihayetinde çizgi oyuncusu olarak sahaya çıktığım Amerikan futbolu... Yıllarca bir sporcu olarak ter dökerek, direkt içinde bulunduğum &ldquo;an&rdquo;lar bunlar. Sınırların zorlandığı her yerde, o dinamizmi ve hızı dondurarak hikayeleştirmeyi amaçlıyorum.
             </p>
-            <div class="monograph-sig">
-              <span class="logo-crop logo-crop--sig">
-                <img src="images/logo-light-hq.png" alt="Emir Ahmed İmza" class="logo-img logo-img--light" loading="lazy" decoding="async">
-                <img src="images/logo-dark-hq.png" alt="Emir Ahmed İmza" class="logo-img logo-img--dark" loading="lazy" decoding="async">
-              </span>
+            <div class="about-sig">
+              <img src="images/logo-light-hq.png" alt="Emir Ahmed İmza" class="logo-img logo-img--light" loading="lazy">
+              <img src="images/logo-dark-hq.png" alt="Emir Ahmed İmza" class="logo-img logo-img--dark" loading="lazy">
             </div>
-            <dl class="monograph-facts">
-              <div class="fact-item">
-                <dt>ANKARA</dt>
+            <dl class="about-facts">
+              <div class="fact">
+                <dt>Ankara</dt>
                 <dd>Merkez Lokasyon</dd>
               </div>
-              <div class="fact-item">
-                <dt>SPOR &amp; AKSİYON</dt>
+              <div class="fact">
+                <dt>Spor &amp; Aksiyon</dt>
                 <dd>Uzmanlık Alanı</dd>
               </div>
             </dl>
@@ -623,251 +520,130 @@
       </div>
     </section>
 
-    <section class="closing" id="iletisim">
-      <div class="wrap" data-reveal="up">
-        <span class="kicker">İLETİŞİM</span>
-        <h2 class="closing-title">Birlikte Çalışalım</h2>
-        <p class="closing-desc">
-          Maç çekimleri, organizasyonlar, takım veya marka projeleriniz için doğrudan iletişime geçebilirsiniz.
-        </p>
+    <!-- CLEAN TYPOGRAPHIC PARTNERS MARQUEE -->
+    <section class="partners" id="markalar" aria-label="Çalıştığım Markalar ve Takımlar">
+      <div class="wrap partners-head">
+        <span class="kicker">İş Birlikleri</span>
+        <h2 class="section-h2">Çalıştığım Markalar &amp; Takımlar</h2>
+      </div>
 
-        <div class="closing-layout">
-          <div class="closing-left">
-            <div class="contact-rows">
-              <a href="https://instagram.com/emirshoots" target="_blank" rel="noopener noreferrer" class="contact-row">
-                <span class="cr-label">Instagram</span>
-                <span class="cr-value">@emirshoots</span>
-                <span class="cr-arrow" aria-hidden="true">&nearr;</span>
-              </a>
-              <a href="mailto:emiirahmd@gmail.com" class="contact-row">
-                <span class="cr-label">E-Posta</span>
-                <span class="cr-value">emiirahmd@gmail.com</span>
-                <span class="cr-arrow" aria-hidden="true">&nearr;</span>
-              </a>
-            </div>
+      <div class="partners-marquee">
+        <div class="partners-track">
+          <span class="partner-item">Drift Therapy</span>
+          <span class="partner-item">Falken Tires</span>
+          <span class="partner-item">THK Anka Amerikan Futbol Takımı</span>
+          <span class="partner-item">Hacettepe Red Deers</span>
+          <span class="partner-item">Hacettepe İİBF Basketbol Takımı</span>
+          <span class="partner-item">SHG Airshow</span>
+        </div>
+        <div class="partners-track" aria-hidden="true">
+          <span class="partner-item">Drift Therapy</span>
+          <span class="partner-item">Falken Tires</span>
+          <span class="partner-item">THK Anka Amerikan Futbol Takımı</span>
+          <span class="partner-item">Hacettepe Red Deers</span>
+          <span class="partner-item">Hacettepe İİBF Basketbol Takımı</span>
+          <span class="partner-item">SHG Airshow</span>
+        </div>
+      </div>
+    </section>
 
-            <div class="insta-window" id="instaWindow" aria-label="Instagram Son Gönderiler">
+    <!-- CONTACT -->
+    <section class="contact" id="iletisim">
+      <div class="wrap" data-reveal>
+        <span class="kicker">İletişim</span>
+        <h2 class="section-h2">Birlikte Çalışalım</h2>
+
+        <div class="contact-layout">
+          <div class="contact-left">
+            <a href="https://instagram.com/emirshoots" target="_blank" rel="noopener noreferrer" class="contact-card">
+              <div>
+                <span class="contact-label">Instagram</span>
+                <span class="contact-value">@emirshoots</span>
+              </div>
+              <span class="contact-arrow" aria-hidden="true">&nearr;</span>
+            </a>
+
+            <a href="mailto:emiirahmd@gmail.com" class="contact-card">
+              <div>
+                <span class="contact-label">E-Posta</span>
+                <span class="contact-value">emiirahmd@gmail.com</span>
+              </div>
+              <span class="contact-arrow" aria-hidden="true">&nearr;</span>
+            </a>
+
+            <div class="insta-window">
               <div class="insta-head">
-                <div class="insta-profile">
-                  <span class="insta-avatar" aria-hidden="true">EA</span>
-                  <div class="insta-handle-wrap">
-                    <span class="insta-handle">@emirshoots</span>
-                    <span class="insta-sub">Son Paylaşımlar</span>
-                  </div>
-                </div>
-                <a href="https://instagram.com/emirshoots" target="_blank" rel="noopener noreferrer" class="insta-follow-btn">
-                  Profili Gör &nearr;
-                </a>
+                <span class="insta-handle">@emirshoots</span>
+                <a href="https://instagram.com/emirshoots" target="_blank" rel="noopener noreferrer" class="insta-follow">Profili Gör &nearr;</a>
               </div>
               <div class="insta-grid" id="instaGrid"></div>
             </div>
           </div>
 
-          <div class="closing-right">
-            <form class="contact-form" id="contactForm" action="https://formsubmit.co/ajax/emiirahmd@gmail.com" method="POST" novalidate>
-              <input type="text" name="_honey" class="form-honey" tabindex="-1" autocomplete="off" aria-hidden="true">
-              <input type="hidden" name="_subject" value="emirshoots.com — Yeni Çekim Talebi">
-              <input type="hidden" name="_template" value="table">
-              <input type="hidden" name="_captcha" value="false">
+          <form class="contact-form" id="contactForm" action="https://formsubmit.co/ajax/emiirahmd@gmail.com" method="POST" novalidate>
+            <input type="text" name="_honey" class="form-honey" tabindex="-1" autocomplete="off" aria-hidden="true">
 
-              <div class="form-row-2">
-                <label class="form-field">
-                  <span class="form-label">Ad Soyad</span>
-                  <input type="text" name="name" required autocomplete="name" placeholder="Adın ve soyadın">
-                </label>
-
-                <label class="form-field">
-                  <span class="form-label">E-Posta</span>
-                  <input type="email" name="email" required autocomplete="email" placeholder="ornek@eposta.com">
-                </label>
-              </div>
-
-              <label class="form-field">
-                <span class="form-label">Çekim Türü / Branş</span>
-                <select name="sport" required>
-                  <option value="Amerikan Futbolu">Amerikan Futbolu</option>
-                  <option value="Motor Sporları / Drift">Motor Sporları / Drift</option>
-                  <option value="Havacılık">Havacılık</option>
-                  <option value="Futbol">Futbol</option>
-                  <option value="Basketbol">Basketbol</option>
-                  <option value="Voleybol">Voleybol</option>
-                  <option value="Marka / Organizasyon">Marka / Organizasyon</option>
-                </select>
+            <div class="form-row">
+              <label class="field">
+                <span>Ad Soyad</span>
+                <input type="text" name="name" required autocomplete="name" placeholder="Adın ve soyadın">
               </label>
-
-              <label class="form-field">
-                <span class="form-label">Mesaj</span>
-                <textarea name="message" rows="4" required placeholder="Etkinlik tarihi, lokasyon ve çekim detaylarından kısaca bahsedebilirsin..."></textarea>
+              <label class="field">
+                <span>E-Posta</span>
+                <input type="email" name="email" required autocomplete="email" placeholder="ornek@eposta.com">
               </label>
-
-              <div class="form-actions">
-                <button type="submit" class="form-submit" id="formSubmitBtn">Mesajı Gönder &rarr;</button>
-              </div>
-              <div class="form-status" id="formStatus" role="status" aria-live="polite"></div>
-            </form>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 5. ÇALIŞTIĞIM MARKALAR & TAKIMLAR — SEAMLESS INFINITE MARQUEE -->
-    <section class="partners-section" id="markalar" aria-label="Çalıştığım Markalar ve Takımlar">
-      <div class="wrap">
-        <div class="partners-head">
-          <span class="kicker">İŞ BİRLİKLERİ</span>
-          <h2 class="partners-title">Çalıştığım Markalar &amp; Takımlar</h2>
-        </div>
-      </div>
-
-      <div class="partners-marquee" role="region" aria-label="Marka ve takım logoları">
-        <div class="partners-track">
-          <div class="partner-card" data-partner="drift-therapy">
-            <span class="partner-emblem" aria-hidden="true">DT</span>
-            <div class="partner-text">
-              <span class="partner-name">Drift Therapy</span>
-              <span class="partner-tag">Motor Sporları</span>
             </div>
-          </div>
 
-          <div class="partner-card" data-partner="falken-tires">
-            <span class="partner-emblem partner-emblem--accent" aria-hidden="true">FLK</span>
-            <div class="partner-text">
-              <span class="partner-name">Falken Tires</span>
-              <span class="partner-tag">Lastik &amp; Drift</span>
-            </div>
-          </div>
+            <label class="field">
+              <span>Çekim Türü / Branş</span>
+              <select name="sport" required>
+                <option value="Amerikan Futbolu">Amerikan Futbolu</option>
+                <option value="Motor Sporları / Drift">Motor Sporları / Drift</option>
+                <option value="Havacılık">Havacılık</option>
+                <option value="Futbol">Futbol</option>
+                <option value="Basketbol">Basketbol</option>
+                <option value="Voleybol">Voleybol</option>
+                <option value="Marka / Organizasyon">Marka / Organizasyon</option>
+              </select>
+            </label>
 
-          <div class="partner-card" data-partner="thk-anka">
-            <span class="partner-emblem" aria-hidden="true">THK</span>
-            <div class="partner-text">
-              <span class="partner-name">THK Anka</span>
-              <span class="partner-tag">Amerikan Futbol Takımı</span>
-            </div>
-          </div>
+            <label class="field">
+              <span>Mesaj</span>
+              <textarea name="message" rows="4" required placeholder="Etkinlik tarihi, lokasyon ve çekim detaylarından kısaca bahsedebilirsin..."></textarea>
+            </label>
 
-          <div class="partner-card" data-partner="hacettepe-red-deers">
-            <span class="partner-emblem partner-emblem--accent" aria-hidden="true">HRD</span>
-            <div class="partner-text">
-              <span class="partner-name">Hacettepe Red Deers</span>
-              <span class="partner-tag">Amerikan Futbolu Takımı</span>
-            </div>
-          </div>
-
-          <div class="partner-card" data-partner="hacettepe-iibf-basketbol">
-            <span class="partner-emblem" aria-hidden="true">İİBF</span>
-            <div class="partner-text">
-              <span class="partner-name">Hacettepe İİBF</span>
-              <span class="partner-tag">Basketbol Takımı</span>
-            </div>
-          </div>
-
-          <div class="partner-card" data-partner="shg-airshow">
-            <span class="partner-emblem partner-emblem--accent" aria-hidden="true">SHG</span>
-            <div class="partner-text">
-              <span class="partner-name">SHG Airshow</span>
-              <span class="partner-tag">Havacılık Gösterisi</span>
-            </div>
-          </div>
-        </div>
-
-        <div class="partners-track" aria-hidden="true">
-          <div class="partner-card" data-partner="drift-therapy">
-            <span class="partner-emblem">DT</span>
-            <div class="partner-text">
-              <span class="partner-name">Drift Therapy</span>
-              <span class="partner-tag">Motor Sporları</span>
-            </div>
-          </div>
-
-          <div class="partner-card" data-partner="falken-tires">
-            <span class="partner-emblem partner-emblem--accent">FLK</span>
-            <div class="partner-text">
-              <span class="partner-name">Falken Tires</span>
-              <span class="partner-tag">Lastik &amp; Drift</span>
-            </div>
-          </div>
-
-          <div class="partner-card" data-partner="thk-anka">
-            <span class="partner-emblem">THK</span>
-            <div class="partner-text">
-              <span class="partner-name">THK Anka</span>
-              <span class="partner-tag">Amerikan Futbol Takımı</span>
-            </div>
-          </div>
-
-          <div class="partner-card" data-partner="hacettepe-red-deers">
-            <span class="partner-emblem partner-emblem--accent">HRD</span>
-            <div class="partner-text">
-              <span class="partner-name">Hacettepe Red Deers</span>
-              <span class="partner-tag">Amerikan Futbolu Takımı</span>
-            </div>
-          </div>
-
-          <div class="partner-card" data-partner="hacettepe-iibf-basketbol">
-            <span class="partner-emblem">İİBF</span>
-            <div class="partner-text">
-              <span class="partner-name">Hacettepe İİBF</span>
-              <span class="partner-tag">Basketbol Takımı</span>
-            </div>
-          </div>
-
-          <div class="partner-card" data-partner="shg-airshow">
-            <span class="partner-emblem partner-emblem--accent">SHG</span>
-            <div class="partner-text">
-              <span class="partner-name">SHG Airshow</span>
-              <span class="partner-tag">Havacılık Gösterisi</span>
-            </div>
-          </div>
+            <button type="submit" class="form-submit" id="formSubmitBtn">Mesajı Gönder &rarr;</button>
+            <div class="form-status" id="formStatus" role="status" aria-live="polite"></div>
+          </form>
         </div>
       </div>
     </section>
   </main>
 
   <footer class="site-foot">
-    <div class="wrap">
-      <div class="foot-inner">
-        <a href="#top" class="foot-brand" aria-label="Emir Ahmed">
-          <span class="logo-crop logo-crop--foot">
-            <img src="images/logo-light-hq.png" alt="Emir Ahmed" class="logo-img logo-img--light" loading="lazy" decoding="async">
-            <img src="images/logo-dark-hq.png" alt="Emir Ahmed" class="logo-img logo-img--dark" loading="lazy" decoding="async">
-          </span>
-        </a>
-        <p class="foot-copy">&copy; 2026 Emir Ahmed. Tüm hakları saklıdır. &mdash; emirshoots.com</p>
-        <div class="foot-nav">
-          <a href="#sporlar" data-fpv-link>Çektiğim Sporlar</a>
-          <a href="#galeri" data-fpv-link>Portfolyo</a>
-          <a href="#hakkimda" data-fpv-link>Hakkımda</a>
-        </div>
+    <div class="wrap foot-inner">
+      <a href="#top" class="foot-brand" aria-label="Emir Ahmed">
+        <img src="images/logo-light-hq.png" alt="Emir Ahmed" class="logo-img logo-img--light" loading="lazy">
+        <img src="images/logo-dark-hq.png" alt="Emir Ahmed" class="logo-img logo-img--dark" loading="lazy">
+      </a>
+      <p class="foot-copy">&copy; 2026 Emir Ahmed. Tüm hakları saklıdır. &mdash; emirshoots.com</p>
+      <div class="foot-links">
+        <a href="#galeri">Portfolyo</a>
+        <a href="#hakkimda">Hakkımda</a>
+        <a href="#iletisim">İletişim</a>
       </div>
     </div>
   </footer>
 
-  <div class="fpv-overlay" id="fpvOverlay" aria-hidden="true">
-    <div class="fpv-streaks"></div>
-    <div class="fpv-iris"></div>
-  </div>
-
-  <div class="dolly-overlay" id="dollyOverlay" aria-hidden="true">
-    <div class="dolly-ring"></div>
-  </div>
-
-  <div class="scene-toast" id="sceneToast" role="status" aria-live="polite"></div>
-
   <div class="viewer" id="viewer" role="dialog" aria-modal="true" aria-hidden="true" aria-label="Fotoğraf Görüntüleyici">
-    <div class="viewer-backdrop"></div>
-
     <div class="viewer-top">
-      <button class="viewer-close" id="viewerClose" type="button" aria-label="Kapat">KAPAT &times;</button>
+      <button class="viewer-close" id="viewerClose" type="button" aria-label="Kapat">Kapat &times;</button>
     </div>
-
-    <button class="viewer-nav viewer-prev" id="viewerPrev" type="button" aria-label="Önceki fotoğraf">&larr;</button>
-
     <div class="viewer-stage">
-      <img src="" alt="Büyütülmüş Görsel" class="viewer-img" id="viewerImg">
+      <button class="viewer-nav viewer-prev" id="viewerPrev" type="button" aria-label="Önceki fotoğraf">&larr;</button>
+      <img src="" alt="" class="viewer-img" id="viewerImg">
+      <button class="viewer-nav viewer-next" id="viewerNext" type="button" aria-label="Sonraki fotoğraf">&rarr;</button>
     </div>
-
-    <button class="viewer-nav viewer-next" id="viewerNext" type="button" aria-label="Sonraki fotoğraf">&rarr;</button>
-
     <div class="viewer-bottom">
       <h3 class="viewer-title" id="viewerTitle"></h3>
       <span class="viewer-meta" id="viewerMeta"></span>
