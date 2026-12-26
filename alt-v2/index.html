@@ -1,0 +1,663 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f2efe9">
+  <title>Emir Ahmed | Spor &amp; Aksiyon Fotoğrafçısı</title>
+  <meta name="description" content="Sahadaki son saniye sayısından asfalttaki lastik dumanına kadar; geri gelmeyecek o saf enerjinin ve adrenalin anının peşindeyim.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=IBM+Plex+Mono:wght@400;500&family=Playfair+Display:ital,wght@0,600;1,400;1,600&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <div class="scroll-rail" id="scrollRail" aria-hidden="true"></div>
+
+  <header class="topbar" id="topbar">
+    <div class="topbar-inner">
+      <a href="#top" class="logo-link" aria-label="Emir Ahmed">
+        <span class="logo-crop">
+          <img src="images/logo-emir-ahmed.png" alt="Emir Ahmed" class="logo-img logo-img--dark">
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Ana menü">
+        <a href="#sporlar" class="nav-item">Çektiğim Sporlar</a>
+        <a href="#galeri" class="nav-item">Portfolyo</a>
+        <a href="#hakkimda" class="nav-item">Hakkımda</a>
+        <a href="#iletisim" class="nav-item nav-item--cta">İletişim</a>
+      </nav>
+
+      <button class="burger" id="burgerBtn" type="button" aria-label="Menüyü aç" aria-expanded="false" aria-controls="mobileMenu">
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <nav class="mobile-menu-nav" aria-label="Mobil menü">
+      <a href="#sporlar" class="mobile-menu-link"><span>01</span>Çektiğim Sporlar</a>
+      <a href="#galeri" class="mobile-menu-link"><span>02</span>Portfolyo</a>
+      <a href="#hakkimda" class="mobile-menu-link"><span>03</span>Hakkımda</a>
+      <a href="#iletisim" class="mobile-menu-link"><span>04</span>İletişim</a>
+    </nav>
+    <p class="mobile-menu-foot">emirshoots.com &middot; Ankara</p>
+  </div>
+
+  <main id="top">
+    <section class="cover">
+      <div class="wrap">
+        <div class="cover-grid">
+          <div class="cover-left" data-reveal="up">
+            <div class="cover-meta-row">
+              <span>ANKARA / TR</span>
+              <span>AKSİYON &amp; SPOR FOTOĞRAFÇISI</span>
+            </div>
+            <h1 class="cover-headline">Hızı Dondur.<br><em>Mücadeleyi Hisset.</em></h1>
+            <p class="cover-lead">
+              Sahadaki son saniye sayısından asfalttaki lastik dumanına kadar; geri gelmeyecek o saf enerjinin ve adrenalin anının peşindeyim.
+            </p>
+            <div class="cover-actions">
+              <a href="#galeri" class="btn-ink">Kareleri Keşfet</a>
+              <a href="#iletisim" class="btn-outline">İletişime Geç</a>
+            </div>
+          </div>
+
+          <div class="cover-right">
+            <figure class="cover-plate" data-reveal="curtain">
+              <img src="images/drift_05.jpg" alt="Emir Ahmed - Red Bull Drift" id="coverImg" decoding="async" fetchpriority="high">
+              <figcaption class="plate-caption">
+                <span>KAPAK &middot; 00</span>
+                <span>RED BULL DRIFT</span>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="disciplines" id="sporlar">
+      <div class="wrap">
+        <div class="section-header" data-reveal="up">
+          <div class="section-header-main">
+            <span class="kicker">01 &mdash; DİSİPLİNLER</span>
+            <h2 class="section-h2">Çektiğim Sporlar</h2>
+          </div>
+          <p class="section-note">Saha içi aksiyon, salon dinamizmi ve yüksek hız gerektiren tüm branşlarda editoryal çekim.</p>
+        </div>
+
+        <div class="discipline-list">
+          <button type="button" class="discipline-row discipline-row--archive" data-jump-filter="futbol">
+            <span class="d-num">01</span>
+            <span class="d-name">Amerikan Futbolu</span>
+            <span class="d-sub">23 Kare &middot; Arşivde</span>
+            <span class="d-action">Arşivi Gör &darr;</span>
+          </button>
+
+          <button type="button" class="discipline-row discipline-row--archive" data-jump-filter="drift">
+            <span class="d-num">02</span>
+            <span class="d-name">Motor Sporları</span>
+            <span class="d-sub">3 Kare &middot; Arşivde</span>
+            <span class="d-action">Arşivi Gör &darr;</span>
+          </button>
+
+          <button type="button" class="discipline-row discipline-row--archive" data-jump-filter="air">
+            <span class="d-num">03</span>
+            <span class="d-name">Havacılık</span>
+            <span class="d-sub">2 Kare &middot; Arşivde</span>
+            <span class="d-action">Arşivi Gör &darr;</span>
+          </button>
+
+          <a href="#iletisim" class="discipline-row discipline-row--booking">
+            <span class="d-num">04</span>
+            <span class="d-name">Futbol</span>
+            <span class="d-sub">Saha &amp; Maç Çekimi</span>
+            <span class="d-action">Çekim Talebi &nearr;</span>
+          </a>
+
+          <a href="#iletisim" class="discipline-row discipline-row--booking">
+            <span class="d-num">05</span>
+            <span class="d-name">Basketbol</span>
+            <span class="d-sub">Salon &amp; Maç Çekimi</span>
+            <span class="d-action">Çekim Talebi &nearr;</span>
+          </a>
+
+          <a href="#iletisim" class="discipline-row discipline-row--booking">
+            <span class="d-num">06</span>
+            <span class="d-name">Voleybol</span>
+            <span class="d-sub">Salon &amp; Maç Çekimi</span>
+            <span class="d-action">Çekim Talebi &nearr;</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="exhibition" id="galeri">
+      <div class="wrap">
+        <div class="exhibition-head" data-reveal="up">
+          <div class="exhibition-title-group">
+            <span class="kicker kicker--light">02 &mdash; SEÇKİ ARŞİV</span>
+            <h2 class="section-h2 section-h2--light">Portfolyo</h2>
+          </div>
+
+          <div class="filter-tabs" id="filterTabs" role="tablist" aria-label="Portfolyo kategorileri">
+            <button type="button" class="tab-btn is-active" data-filter="all" role="tab" aria-selected="true">
+              Tüm Çalışmalar <sup class="tab-count" data-count="all">28</sup>
+            </button>
+            <button type="button" class="tab-btn" data-filter="futbol" role="tab" aria-selected="false">
+              Amerikan Futbolu <sup class="tab-count" data-count="futbol">23</sup>
+            </button>
+            <button type="button" class="tab-btn" data-filter="drift" role="tab" aria-selected="false">
+              Motor Sporları <sup class="tab-count" data-count="drift">3</sup>
+            </button>
+            <button type="button" class="tab-btn" data-filter="air" role="tab" aria-selected="false">
+              Havacılık <sup class="tab-count" data-count="air">2</sup>
+            </button>
+          </div>
+        </div>
+
+        <div class="contact-sheet" id="contactSheet">
+          <article class="frame" data-cat="futbol" data-index="0" data-src="images/amf_43.jpg" data-category="Amerikan Futbolu" data-title="Açık Alana Depar" data-meta="2026" tabindex="0" role="button" aria-label="Açık Alana Depar — Amerikan Futbolu, 2026">
+            <div class="frame-img-wrap">
+              <img src="images/amf_43.jpg" alt="Açık Alana Depar" loading="lazy" decoding="async">
+            </div>
+            <div class="frame-info">
+              <div class="frame-info-top">
+                <span class="frame-num">01</span>
+                <span class="frame-cat">Amerikan Futbolu</span>
+              </div>
+              <h3 class="frame-title">Açık Alana Depar</h3>
+              <span class="frame-meta">2026</span>
+            </div>
+          </article>
+
+          <article class="frame" data-cat="futbol" data-index="1" data-src="images/amf_44.jpg" data-category="Amerikan Futbolu" data-title="Havada İkili Mücadele" data-meta="2026" tabindex="0" role="button" aria-label="Havada İkili Mücadele — Amerikan Futbolu, 2026">
+            <div class="frame-img-wrap">
+              <img src="images/amf_44.jpg" alt="Havada İkili Mücadele" loading="lazy" decoding="async">
+            </div>
+            <div class="frame-info">
+              <div class="frame-info-top">
+                <span class="frame-num">02</span>
+                <span class="frame-cat">Amerikan Futbolu</span>
+              </div>
+              <h3 class="frame-title">Havada İkili Mücadele</h3>
+              <span class="frame-meta">2026</span>
+            </div>
+          </article>
+
+          <article class="frame" data-cat="futbol" data-index="2" data-src="images/amf_45.jpg" data-category="Amerikan Futbolu" data-title="Kanatta Hızlı Kaçış" data-meta="2026" tabindex="0" role="button" aria-label="Kanatta Hızlı Kaçış — Amerikan Futbolu, 2026">
+            <div class="frame-img-wrap">
+              <img src="images/amf_45.jpg" alt="Kanatta Hızlı Kaçış" loading="lazy" decoding="async">
+            </div>
+            <div class="frame-info">
+              <div class="frame-info-top">
+                <span class="frame-num">03</span>
+                <span class="frame-cat">Amerikan Futbolu</span>
+              </div>
+              <h3 class="frame-title">Kanatta Hızlı Kaçış</h3>
+              <span class="frame-meta">2026</span>
+            </div>
+          </article>
+
+          <article class="frame" data-cat="futbol" data-index="3" data-src="images/amf_46.jpg" data-category="Amerikan Futbolu" data-title="Çerçeve İçinde Odak" data-meta="2026" tabindex="0" role="button" aria-label="Çerçeve İçinde Odak — Amerikan Futbolu, 2026">
+            <div class="frame-img-wrap">
+              <img src="images/amf_46.jpg" alt="Çerçeve İçinde Odak" loading="lazy" decoding="async">
+            </div>
+            <div class="frame-info">
+              <div class="frame-info-top">
+                <span class="frame-num">04</span>
+                <span class="frame-cat">Amerikan Futbolu</span>
+              </div>
+              <h3 class="frame-title">Çerçeve İçinde Odak</h3>
+              <span class="frame-meta">2026</span>
+            </div>
+          </article>
+
+          <article class="frame" data-cat="futbol" data-index="4" data-src="images/amf_47.jpg" data-category="Amerikan Futbolu" data-title="İki Kask Arasında" data-meta="2026" tabindex="0" role="button" aria-label="İki Kask Arasında — Amerikan Futbolu, 2026">
+            <div class="frame-img-wrap">
+              <img src="images/amf_47.jpg" alt="İki Kask Arasında" loading="lazy" decoding="async">
+            </div>
+            <div class="frame-info">
+              <div class="frame-info-top">
+                <span class="frame-num">05</span>
+                <span class="frame-cat">Amerikan Futbolu</span>
+              </div>
+              <h3 class="frame-title">İki Kask Arasında</h3>
+              <span class="frame-meta">2026</span>
+            </div>
+          </article>
+
+          <article class="frame" data-cat="futbol" data-index="5" data-src="images/amf_48.jpg" data-category="Amerikan Futbolu" data-title="Kenarda Patlayan Coşku" data-meta="2026" tabindex="0" role="button" aria-label="Kenarda Patlayan Coşku — Amerikan Futbolu, 2026">
+            <div class="frame-img-wrap">
+              <img src="images/amf_48.jpg" alt="Kenarda Patlayan Coşku" loading="lazy" decoding="async">
+            </div>
+            <div class="frame-info">
+              <div class="frame-info-top">
+                <span class="frame-num">06</span>
+                <span class="frame-cat">Amerikan Futbolu</span>
+              </div>
+              <h3 class="frame-title">Kenarda Patlayan Coşku</h3>
+              <span class="frame-meta">2026</span>
+            </div>
+          </article>
+
+          <article class="frame" data-cat="futbol" data-index="6" data-src="images/amf_49.jpg" data-category="Amerikan Futbolu" data-title="Huddle&#39;da Son Söz" data-meta="2026" tabindex="0" role="button" aria-label="Huddle&#39;da Son Söz — Amerikan Futbolu, 2026">
+            <div class="frame-img-wrap">
+              <img src="images/amf_49.jpg" alt="Huddle&#39;da Son Söz" loading="lazy" decoding="async">
+            </div>
+            <div class="frame-info">
+              <div class="frame-info-top">
+                <span class="frame-num">07</span>
+                <span class="frame-cat">Amerikan Futbolu</span>
+              </div>
+              <h3 class="frame-title">Huddle'da Son Söz</h3>
+              <span class="frame-meta">2026</span>
+            </div>
+          </article>
+
+          <article class="frame" data-cat="futbol" data-index="7" data-src="images/amf_50.jpg" data-category="Amerikan Futbolu" data-title="Lenslerdeki Mavi Yansıma" data-meta="2026" tabindex="0" role="button" aria-label="Lenslerdeki Mavi Yansıma — Amerikan Futbolu, 2026">
+            <div class="frame-img-wrap">
+              <img src="images/amf_50.jpg" alt="Lenslerdeki Mavi Yansıma" loading="lazy" decoding="async">
+            </div>
+            <div class="frame-info">
+              <div class="frame-info-top">
+                <span class="frame-num">08</span>
+                <span class="frame-cat">Amerikan Futbolu</span>
+              </div>
+              <h3 class="frame-title">Lenslerdeki Mavi Yansıma</h3>
+              <span class="frame-meta">2026</span>
+            </div>
+          </article>
+
+          <article class="frame" data-cat="futbol" data-index="8" data-src="images/amf_40.jpg" data-category="Amerikan Futbolu" data-title="Temas ve Denge" data-meta="2026" tabindex="0" role="button" aria-label="Temas ve Denge — Amerikan Futbolu, 2026">
+            <div class="frame-img-wrap">
+              <img src="images/amf_40.jpg" alt="Temas ve Denge" loading="lazy" decoding="async">
+            </div>
+            <div class="frame-info">
+              <div class="frame-info-top">
+                <span class="frame-num">09</span>
+                <span class="frame-cat">Amerikan Futbolu</span>
+              </div>
+              <h3 class="frame-title">Temas ve Denge</h3>
+              <span class="frame-meta">2026</span>
+            </div>
+          </article>
+
+          <article class="frame" data-cat="futbol" data-index="9" data-src="images/amf_41.jpg" data-category="Amerikan Futbolu" data-title="Çimdeki Yorgun Zırh" data-meta="2026" tabindex="0" role="button" aria-label="Çimdeki Yorgun Zırh — Amerikan Futbolu, 2026">
+            <div class="frame-img-wrap">
+              <img src="images/amf_41.jpg" alt="Çimdeki Yorgun Zırh" loading="lazy" decoding="async">
+            </div>
+            <div class="frame-info">
+              <div class="frame-info-top">
+                <span class="frame-num">10</span>
+                <span class="frame-cat">Amerikan Futbolu</span>
+              </div>
+              <h3 class="frame-title">Çimdeki Yorgun Zırh</h3>
+              <span class="frame-meta">2026</span>
+            </div>
+          </article>
+
+          <article class="frame" data-cat="futbol" data-index="10" data-src="images/amf_42.jpg" data-category="Amerikan Futbolu" data-title="Kenardan Sahaya Bakış" data-meta="2026" tabindex="0" role="button" aria-label="Kenardan Sahaya Bakış — Amerikan Futbolu, 2026">
+            <div class="frame-img-wrap">
+              <img src="images/amf_42.jpg" alt="Kenardan Sahaya Bakış" loading="lazy" decoding="async">
+            </div>
+            <div class="frame-info">
+              <div class="frame-info-top">
+                <span class="frame-num">11</span>
+                <span class="frame-cat">Amerikan Futbolu</span>
+              </div>
+              <h3 class="frame-title">Kenardan Sahaya Bakış</h3>
+              <span class="frame-meta">2026</span>
+            </div>
+          </article>
+
+          <article class="frame" data-cat="futbol" data-index="11" data-src="images/amf_28.jpg" data-category="Amerikan Futbolu" data-title="Gülümseyen Pas" data-meta="2026" tabindex="0" role="button" aria-label="Gülümseyen Pas — Amerikan Futbolu, 2026">
+            <div class="frame-img-wrap">
+              <img src="images/amf_28.jpg" alt="Gülümseyen Pas" loading="lazy" decoding="async">
+            </div>
+            <div class="frame-info">
+              <div class="frame-info-top">
+                <span class="frame-num">12</span>
+                <span class="frame-cat">Amerikan Futbolu</span>
+              </div>
+              <h3 class="frame-title">Gülümseyen Pas</h3>
+              <span class="frame-meta">2026</span>
+            </div>
+          </article>
+
+          <article class="frame" data-cat="futbol" data-index="12" data-src="images/amf_15.jpg" data-category="Amerikan Futbolu" data-title="Havada Asılı Pas" data-meta="2026" tabindex="0" role="button" aria-label="Havada Asılı Pas — Amerikan Futbolu, 2026">
+            <div class="frame-img-wrap">
+              <img src="images/amf_15.jpg" alt="Havada Asılı Pas" loading="lazy" decoding="async">
+            </div>
+            <div class="frame-info">
+              <div class="frame-info-top">
+                <span class="frame-num">13</span>
+                <span class="frame-cat">Amerikan Futbolu</span>
+              </div>
+              <h3 class="frame-title">Havada Asılı Pas</h3>
+              <span class="frame-meta">2026</span>
+            </div>
+          </article>
+
+          <article class="frame" data-cat="futbol" data-index="13" data-src="images/amf_16.jpg" data-category="Amerikan Futbolu" data-title="Göğe Uzanan Yakalayış" data-meta="2026" tabindex="0" role="button" aria-label="Göğe Uzanan Yakalayış — Amerikan Futbolu, 2026">
+            <div class="frame-img-wrap">
+              <img src="images/amf_16.jpg" alt="Göğe Uzanan Yakalayış" loading="lazy" decoding="async">
+            </div>
+            <div class="frame-info">
+              <div class="frame-info-top">
+                <span class="frame-num">14</span>
+                <span class="frame-cat">Amerikan Futbolu</span>
+              </div>
+              <h3 class="frame-title">Göğe Uzanan Yakalayış</h3>
+              <span class="frame-meta">2026</span>
+            </div>
+          </article>
+
+          <article class="frame" data-cat="futbol" data-index="14" data-src="images/amf_17.jpg" data-category="Amerikan Futbolu" data-title="Sert Hamle Öncesi" data-meta="2026" tabindex="0" role="button" aria-label="Sert Hamle Öncesi — Amerikan Futbolu, 2026">
+            <div class="frame-img-wrap">
+              <img src="images/amf_17.jpg" alt="Sert Hamle Öncesi" loading="lazy" decoding="async">
+            </div>
+            <div class="frame-info">
+              <div class="frame-info-top">
+                <span class="frame-num">15</span>
+                <span class="frame-cat">Amerikan Futbolu</span>
+              </div>
+              <h3 class="frame-title">Sert Hamle Öncesi</h3>
+              <span class="frame-meta">2026</span>
+            </div>
+          </article>
+
+          <article class="frame" data-cat="futbol" data-index="15" data-src="images/amf_18.jpg" data-category="Amerikan Futbolu" data-title="Kırmızı Darbe Anı" data-meta="2026" tabindex="0" role="button" aria-label="Kırmızı Darbe Anı — Amerikan Futbolu, 2026">
+            <div class="frame-img-wrap">
+              <img src="images/amf_18.jpg" alt="Kırmızı Darbe Anı" loading="lazy" decoding="async">
+            </div>
+            <div class="frame-info">
+              <div class="frame-info-top">
+                <span class="frame-num">16</span>
+                <span class="frame-cat">Amerikan Futbolu</span>
+              </div>
+              <h3 class="frame-title">Kırmızı Darbe Anı</h3>
+              <span class="frame-meta">2026</span>
+            </div>
+          </article>
+
+          <article class="frame" data-cat="futbol" data-index="16" data-src="images/amf_19.jpg" data-category="Amerikan Futbolu" data-title="Çıkış Öncesi Duruş" data-meta="2026" tabindex="0" role="button" aria-label="Çıkış Öncesi Duruş — Amerikan Futbolu, 2026">
+            <div class="frame-img-wrap">
+              <img src="images/amf_19.jpg" alt="Çıkış Öncesi Duruş" loading="lazy" decoding="async">
+            </div>
+            <div class="frame-info">
+              <div class="frame-info-top">
+                <span class="frame-num">17</span>
+                <span class="frame-cat">Amerikan Futbolu</span>
+              </div>
+              <h3 class="frame-title">Çıkış Öncesi Duruş</h3>
+              <span class="frame-meta">2026</span>
+            </div>
+          </article>
+
+          <article class="frame" data-cat="futbol" data-index="17" data-src="images/amf_20.jpg" data-category="Amerikan Futbolu" data-title="Omuz Omuza Çarpışma" data-meta="2026" tabindex="0" role="button" aria-label="Omuz Omuza Çarpışma — Amerikan Futbolu, 2026">
+            <div class="frame-img-wrap">
+              <img src="images/amf_20.jpg" alt="Omuz Omuza Çarpışma" loading="lazy" decoding="async">
+            </div>
+            <div class="frame-info">
+              <div class="frame-info-top">
+                <span class="frame-num">18</span>
+                <span class="frame-cat">Amerikan Futbolu</span>
+              </div>
+              <h3 class="frame-title">Omuz Omuza Çarpışma</h3>
+              <span class="frame-meta">2026</span>
+            </div>
+          </article>
+
+          <article class="frame frame--tall" data-cat="drift" data-index="18" data-src="images/drift_04.jpg" data-category="Motor Sporları" data-title="Altın Saat &amp; Asfalt" data-meta="Ağustos 2026, Çankırı Tuzfest" tabindex="0" role="button" aria-label="Altın Saat &amp; Asfalt — Motor Sporları, Ağustos 2026, Çankırı Tuzfest">
+            <div class="frame-img-wrap">
+              <img src="images/drift_04.jpg" alt="Sunset Drift" loading="lazy" decoding="async">
+            </div>
+            <div class="frame-info">
+              <div class="frame-info-top">
+                <span class="frame-num">19</span>
+                <span class="frame-cat">Motor Sporları</span>
+              </div>
+              <h3 class="frame-title">Altın Saat &amp; Asfalt</h3>
+              <span class="frame-meta">Ağustos 2026, Çankırı Tuzfest</span>
+            </div>
+          </article>
+
+          <article class="frame frame--wide" data-cat="futbol" data-index="19" data-src="images/amf_01.jpg" data-category="Amerikan Futbolu" data-title="Sert Mücadele" data-meta="Mart 2026, Hacettepe Üniversitesi" tabindex="0" role="button" aria-label="Sert Mücadele — Amerikan Futbolu, Mart 2026, Hacettepe Üniversitesi">
+            <div class="frame-img-wrap">
+              <img src="images/amf_01.jpg" alt="Hacettepe Tackle" loading="lazy" decoding="async">
+            </div>
+            <div class="frame-info">
+              <div class="frame-info-top">
+                <span class="frame-num">20</span>
+                <span class="frame-cat">Amerikan Futbolu</span>
+              </div>
+              <h3 class="frame-title">Sert Mücadele</h3>
+              <span class="frame-meta">Mart 2026, Hacettepe Üniversitesi</span>
+            </div>
+          </article>
+
+          <article class="frame frame--wide" data-cat="drift" data-index="20" data-src="images/drift_01.jpg" data-category="Motor Sporları" data-title="Lastik Dumanı &amp; Açı" data-meta="Ağustos 2026, Çankırı Tuzfest" tabindex="0" role="button" aria-label="Lastik Dumanı &amp; Açı — Motor Sporları, Ağustos 2026, Çankırı Tuzfest">
+            <div class="frame-img-wrap">
+              <img src="images/drift_01.jpg" alt="Falken Drift Smoke" loading="lazy" decoding="async">
+            </div>
+            <div class="frame-info">
+              <div class="frame-info-top">
+                <span class="frame-num">21</span>
+                <span class="frame-cat">Motor Sporları</span>
+              </div>
+              <h3 class="frame-title">Lastik Dumanı &amp; Açı</h3>
+              <span class="frame-meta">Ağustos 2026, Çankırı Tuzfest</span>
+            </div>
+          </article>
+
+          <article class="frame frame--wide" data-cat="air" data-index="21" data-src="images/air_01.jpg" data-category="Havacılık" data-title="USAF T-6 Gökyüzü Manevrası" data-meta="Eylül 2026, SHG Airshow" tabindex="0" role="button" aria-label="USAF T-6 Gökyüzü Manevrası — Havacılık, Eylül 2026, SHG Airshow">
+            <div class="frame-img-wrap">
+              <img src="images/air_01.jpg" alt="USAF T-6 Texan" loading="lazy" decoding="async">
+            </div>
+            <div class="frame-info">
+              <div class="frame-info-top">
+                <span class="frame-num">22</span>
+                <span class="frame-cat">Havacılık</span>
+              </div>
+              <h3 class="frame-title">USAF T-6 Gökyüzü Manevrası</h3>
+              <span class="frame-meta">Eylül 2026, SHG Airshow</span>
+            </div>
+          </article>
+
+          <article class="frame" data-cat="futbol" data-index="22" data-src="images/amf_03.jpg" data-category="Amerikan Futbolu" data-title="Çizgideki Gerginlik" data-meta="Mart 2026, Hacettepe Üniversitesi" tabindex="0" role="button" aria-label="Çizgideki Gerginlik — Amerikan Futbolu, Mart 2026, Hacettepe Üniversitesi">
+            <div class="frame-img-wrap">
+              <img src="images/amf_03.jpg" alt="Line of Scrimmage" loading="lazy" decoding="async">
+            </div>
+            <div class="frame-info">
+              <div class="frame-info-top">
+                <span class="frame-num">23</span>
+                <span class="frame-cat">Amerikan Futbolu</span>
+              </div>
+              <h3 class="frame-title">Çizgideki Gerginlik</h3>
+              <span class="frame-meta">Mart 2026, Hacettepe Üniversitesi</span>
+            </div>
+          </article>
+
+          <article class="frame" data-cat="drift" data-index="23" data-src="images/drift_02.jpg" data-category="Motor Sporları" data-title="Apex &amp; Güç" data-meta="Ağustos 2026, Çankırı Tuzfest" tabindex="0" role="button" aria-label="Apex &amp; Güç — Motor Sporları, Ağustos 2026, Çankırı Tuzfest">
+            <div class="frame-img-wrap">
+              <img src="images/drift_02.jpg" alt="Falken Apex" loading="lazy" decoding="async">
+            </div>
+            <div class="frame-info">
+              <div class="frame-info-top">
+                <span class="frame-num">24</span>
+                <span class="frame-cat">Motor Sporları</span>
+              </div>
+              <h3 class="frame-title">Apex &amp; Güç</h3>
+              <span class="frame-meta">Ağustos 2026, Çankırı Tuzfest</span>
+            </div>
+          </article>
+
+          <article class="frame frame--wide" data-cat="air" data-index="24" data-src="images/air_02.jpg" data-category="Havacılık" data-title="Tarihsel Alçak Geçiş" data-meta="Eylül 2026, SHG Airshow" tabindex="0" role="button" aria-label="Tarihsel Alçak Geçiş — Havacılık, Eylül 2026, SHG Airshow">
+            <div class="frame-img-wrap">
+              <img src="images/air_02.jpg" alt="Spitfire Low Pass" loading="lazy" decoding="async">
+            </div>
+            <div class="frame-info">
+              <div class="frame-info-top">
+                <span class="frame-num">25</span>
+                <span class="frame-cat">Havacılık</span>
+              </div>
+              <h3 class="frame-title">Tarihsel Alçak Geçiş</h3>
+              <span class="frame-meta">Eylül 2026, SHG Airshow</span>
+            </div>
+          </article>
+
+          <article class="frame" data-cat="futbol" data-index="25" data-src="images/amf_12.jpg" data-category="Amerikan Futbolu" data-title="Patlayıcı Güç" data-meta="Eylül 2026, THK Anka Tryouts" tabindex="0" role="button" aria-label="Patlayıcı Güç — Amerikan Futbolu, Eylül 2026, THK Anka Tryouts">
+            <div class="frame-img-wrap">
+              <img src="images/amf_12.jpg" alt="Tryouts Sprint" loading="lazy" decoding="async">
+            </div>
+            <div class="frame-info">
+              <div class="frame-info-top">
+                <span class="frame-num">26</span>
+                <span class="frame-cat">Amerikan Futbolu</span>
+              </div>
+              <h3 class="frame-title">Patlayıcı Güç</h3>
+              <span class="frame-meta">Eylül 2026, THK Anka Tryouts</span>
+            </div>
+          </article>
+
+          <article class="frame" data-cat="futbol" data-index="26" data-src="images/amf_13.jpg" data-category="Amerikan Futbolu" data-title="Kıyasıya Mücadele" data-meta="Mart 2026, Hacettepe Üniversitesi" tabindex="0" role="button" aria-label="Kıyasıya Mücadele — Amerikan Futbolu, Mart 2026, Hacettepe Üniversitesi">
+            <div class="frame-img-wrap">
+              <img src="images/amf_13.jpg" alt="Tackle Anı" loading="lazy" decoding="async">
+            </div>
+            <div class="frame-info">
+              <div class="frame-info-top">
+                <span class="frame-num">27</span>
+                <span class="frame-cat">Amerikan Futbolu</span>
+              </div>
+              <h3 class="frame-title">Kıyasıya Mücadele</h3>
+              <span class="frame-meta">Mart 2026, Hacettepe Üniversitesi</span>
+            </div>
+          </article>
+
+          <article class="frame" data-cat="futbol" data-index="27" data-src="images/amf_14.jpg" data-category="Amerikan Futbolu" data-title="Odak ve Bekleyiş" data-meta="Mart 2026, Hacettepe Üniversitesi" tabindex="0" role="button" aria-label="Odak ve Bekleyiş — Amerikan Futbolu, Mart 2026, Hacettepe Üniversitesi">
+            <div class="frame-img-wrap">
+              <img src="images/amf_14.jpg" alt="Hücum Hattı" loading="lazy" decoding="async">
+            </div>
+            <div class="frame-info">
+              <div class="frame-info-top">
+                <span class="frame-num">28</span>
+                <span class="frame-cat">Amerikan Futbolu</span>
+              </div>
+              <h3 class="frame-title">Odak ve Bekleyiş</h3>
+              <span class="frame-meta">Mart 2026, Hacettepe Üniversitesi</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="monograph" id="hakkimda">
+      <div class="wrap">
+        <div class="monograph-grid">
+          <figure class="monograph-portrait" data-reveal="up">
+            <img src="images/about.png" alt="Emir Ahmed" loading="lazy" decoding="async">
+            <figcaption>
+              <span>EMİR AHMED</span>
+              <span>ANKARA</span>
+            </figcaption>
+          </figure>
+
+          <div class="monograph-body" data-reveal="up">
+            <span class="kicker">03 &mdash; HAKKIMDA</span>
+            <h2 class="section-h2">Vizyon &amp; Hikaye</h2>
+            <blockquote class="monograph-quote">
+              &ldquo;Benim için fotoğraf; bir otomobilin virajdaki keskinliği, bir sporcunun ter damlalarının havada asılı kaldığı saniye ve mücadelenin içindeki saf enerjidir.&rdquo;
+            </blockquote>
+            <p class="monograph-text">
+              Bugüne kadar hayatım hep sporla iç içe geçti. Yüzme, tenis, basketbol, futbol ve nihayetinde çizgi oyuncusu olarak sahaya çıktığım Amerikan futbolu... Yıllarca bir sporcu olarak ter dökerek, direkt içinde bulunduğum &ldquo;an&rdquo;lar bunlar. Sınırların zorlandığı her yerde, o dinamizmi ve hızı dondurarak hikayeleştirmeyi amaçlıyorum.
+            </p>
+            <div class="monograph-sig">
+              <span class="logo-crop logo-crop--sig">
+                <img src="images/logo-emir-ahmed.png" alt="Emir Ahmed İmza" class="logo-img logo-img--dark" loading="lazy" decoding="async">
+              </span>
+            </div>
+            <dl class="monograph-facts">
+              <div class="fact-item">
+                <dt>ANKARA</dt>
+                <dd>Merkez Lokasyon</dd>
+              </div>
+              <div class="fact-item">
+                <dt>SPOR &amp; AKSİYON</dt>
+                <dd>Uzmanlık Alanı</dd>
+              </div>
+            </dl>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="closing" id="iletisim">
+      <div class="wrap" data-reveal="up">
+        <span class="kicker kicker--light">04 &mdash; İLETİŞİM</span>
+        <h2 class="closing-title">Birlikte Çalışalım</h2>
+        <p class="closing-desc">
+          Maç çekimleri, organizasyonlar, takım veya marka projeleriniz için doğrudan iletişime geçebilirsiniz.
+        </p>
+
+        <div class="contact-rows">
+          <a href="https://instagram.com/emirshoots" target="_blank" rel="noopener noreferrer" class="contact-row">
+            <span class="cr-label">Instagram</span>
+            <span class="cr-value">@emirshoots</span>
+            <span class="cr-arrow" aria-hidden="true">&nearr;</span>
+          </a>
+          <a href="mailto:emiirahmd@gmail.com" class="contact-row">
+            <span class="cr-label">E-Posta</span>
+            <span class="cr-value">emiirahmd@gmail.com</span>
+            <span class="cr-arrow" aria-hidden="true">&nearr;</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-foot">
+    <div class="wrap">
+      <div class="foot-inner">
+        <a href="#top" class="foot-brand" aria-label="Emir Ahmed">
+          <span class="logo-crop logo-crop--foot">
+            <img src="images/logo-emir-ahmed.png" alt="Emir Ahmed" class="logo-img" loading="lazy" decoding="async">
+          </span>
+        </a>
+        <p class="foot-copy">&copy; 2026 Emir Ahmed. Tüm hakları saklıdır. &mdash; emirshoots.com</p>
+        <div class="foot-nav">
+          <a href="#sporlar">Çektiğim Sporlar</a>
+          <a href="#galeri">Portfolyo</a>
+          <a href="#hakkimda">Hakkımda</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <div class="viewer" id="viewer" role="dialog" aria-modal="true" aria-hidden="true" aria-label="Fotoğraf Görüntüleyici">
+    <div class="viewer-backdrop"></div>
+
+    <div class="viewer-top">
+      <span class="viewer-counter" id="viewerCounter">01 / 28</span>
+      <button class="viewer-close" id="viewerClose" type="button" aria-label="Kapat">KAPAT &times;</button>
+    </div>
+
+    <button class="viewer-nav viewer-prev" id="viewerPrev" type="button" aria-label="Önceki fotoğraf">&larr;</button>
+
+    <div class="viewer-stage">
+      <img src="" alt="Büyütülmüş Görsel" class="viewer-img" id="viewerImg">
+    </div>
+
+    <button class="viewer-nav viewer-next" id="viewerNext" type="button" aria-label="Sonraki fotoğraf">&rarr;</button>
+
+    <div class="viewer-bottom">
+      <span class="viewer-cat" id="viewerCat"></span>
+      <h3 class="viewer-title" id="viewerTitle"></h3>
+      <span class="viewer-meta" id="viewerMeta"></span>
+    </div>
+  </div>
+</body>
+</html>
