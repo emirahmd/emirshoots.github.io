@@ -1,7 +1,6 @@
 'use strict';
 
 (() => {
-  const THEME_KEY = 'emirshoots-theme';
   // Behold.so veya uyumlu JSON feed URL'si eklendiğinde @emirshoots son gönderileri otomatik çekilir.
   const INSTAGRAM_FEED_URL = '';
 
@@ -10,7 +9,6 @@
     const body = document.body;
     const topbar = document.getElementById('topbar');
     const scrollRail = document.getElementById('scrollRail');
-    const themeToggle = document.getElementById('themeToggle');
     const burgerBtn = document.getElementById('burgerBtn');
     const mobileMenu = document.getElementById('mobileMenu');
 
@@ -18,30 +16,7 @@
       window.matchMedia &&
       window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-    /* 1. Light / Dark Theme */
-    const setTheme = (theme) => {
-      const next = theme === 'light' ? 'light' : 'dark';
-      docEl.setAttribute('data-theme', next);
-      try {
-        localStorage.setItem(THEME_KEY, next);
-      } catch (_) {}
-      const meta = document.querySelector('meta[name="theme-color"]');
-      if (meta) meta.setAttribute('content', next === 'dark' ? '#090a0d' : '#f6f6f4');
-      if (themeToggle) {
-        themeToggle.setAttribute(
-          'aria-label',
-          next === 'dark' ? 'Açık temaya geç' : 'Koyu temaya geç'
-        );
-      }
-    };
-
-    if (themeToggle) {
-      themeToggle.addEventListener('click', () => {
-        setTheme(docEl.getAttribute('data-theme') === 'dark' ? 'light' : 'dark');
-      });
-    }
-
-    /* 2. Scroll Progress & Sticky Header */
+    /* 1. Scroll Progress & Sticky Header */
     let ticking = false;
     const onScroll = () => {
       if (ticking) return;
@@ -296,13 +271,13 @@
     };
 
     const instaFallback = () => {
-      renderInsta(
-        allFrames.slice(0, 6).map((f) => ({
-          src: f.dataset.src,
-          alt: f.dataset.title || '@emirshoots',
-          href: 'https://instagram.com/emirshoots',
-        }))
-      );
+      if (!instaGrid) return;
+      instaGrid.style.display = 'block';
+      instaGrid.innerHTML =
+        '<div class="insta-cta-card">' +
+        '<p>Maç günü paylaşımları için Instagram hesabımı takip edebilirsin.</p>' +
+        '<a href="https://instagram.com/emirshoots" target="_blank" rel="noopener noreferrer" class="insta-cta-link">@emirshoots hesabına git &nearr;</a>' +
+        '</div>';
     };
 
     if (INSTAGRAM_FEED_URL.trim()) {
@@ -344,6 +319,7 @@
         const name = (fd.get('name') || '').toString().trim();
         const email = (fd.get('email') || '').toString().trim();
         const sport = (fd.get('sport') || '').toString().trim();
+        const eventDate = (fd.get('event_date') || '').toString().trim();
         const message = (fd.get('message') || '').toString().trim();
 
         if (!name || !email || !message) {
@@ -371,6 +347,7 @@
               name,
               email,
               sport,
+              event_date: eventDate || 'Belirtilmedi',
               message,
               _subject: 'emirshoots.com — Yeni Çekim Talebi',
               _template: 'table',
@@ -391,6 +368,56 @@
         }
       });
     }
+
+    /* 10. Portfolio Image Copyright Protection (Right-Click & Drag Guard) */
+    const protectedImgs = Array.from(
+      document.querySelectorAll('.hero-slide, .frame img, .viewer-img, .about-photo img')
+    );
+    let toastEl = null;
+    let toastTimer = null;
+
+    const showCopyrightToast = () => {
+      if (!toastEl) {
+        toastEl = document.createElement('div');
+        toastEl.className = 'copyright-toast';
+        toastEl.setAttribute('role', 'status');
+        toastEl.setAttribute('aria-live', 'polite');
+        toastEl.textContent = '© Emir Ahmed — Bu görsel telif koruması altındadır.';
+        body.appendChild(toastEl);
+      }
+      toastEl.classList.add('is-visible');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        if (toastEl) toastEl.classList.remove('is-visible');
+      }, 2200);
+    };
+
+    protectedImgs.forEach((img) => {
+      img.setAttribute('draggable', 'false');
+    });
+
+    const isProtectedTarget = (target) => {
+      if (!target || !target.closest) return false;
+      return Boolean(
+        target.closest('.frame') ||
+          target.closest('.viewer-stage') ||
+          target.closest('.about-photo') ||
+          (target.tagName === 'IMG' && target.closest('.hero'))
+      );
+    };
+
+    document.addEventListener('contextmenu', (e) => {
+      if (isProtectedTarget(e.target)) {
+        e.preventDefault();
+        showCopyrightToast();
+      }
+    });
+
+    document.addEventListener('dragstart', (e) => {
+      if (isProtectedTarget(e.target)) {
+        e.preventDefault();
+      }
+    });
   };
 
   if (document.readyState === 'loading') {

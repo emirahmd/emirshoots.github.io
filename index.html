@@ -3,18 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#090a0d">
-  <script>
-    (function () {
-      try {
-        var saved = localStorage.getItem("emirshoots-theme");
-        var theme = (saved === "light" || saved === "dark") ? saved : "dark";
-        document.documentElement.setAttribute("data-theme", theme);
-        var meta = document.querySelector("meta[name=\"theme-color\"]");
-        if (meta) meta.setAttribute("content", theme === "light" ? "#f6f6f4" : "#090a0d");
-      } catch (e) {}
-    })();
-  </script>
+  <meta name="theme-color" content="#091322">
   <title>Emir Ahmed | Ankara Spor Fotoğrafçısı — Spor &amp; Aksiyon Portfolyosu</title>
   <meta name="description" content="Ankara spor fotoğrafçısı Emir Ahmed — Amerikan futbolu, motor sporları, drift, havacılık, futbol, basketbol ve voleybol maç çekimleri. Sahadaki saf enerji ve aksiyonun peşinde.">
   <meta name="keywords" content="Ankara spor fotoğrafçısı, spor fotoğrafçısı Ankara, aksiyon fotoğrafçısı, Amerikan futbolu fotoğrafçısı, motor sporları fotoğrafçısı, drift fotoğrafçısı, maç çekimi Ankara, Emir Ahmed, emirshoots">
@@ -81,17 +70,12 @@
 
       <div class="topbar-center">
         <a href="#top" class="logo-link" aria-label="Emir Ahmed Ana Sayfa">
-          <img src="images/logo-light-hq.png" alt="Emir Ahmed" class="logo-img logo-img--light">
-          <img src="images/logo-dark-hq.png" alt="Emir Ahmed" class="logo-img logo-img--dark">
+          <img src="images/logo-dark-hq.png" alt="Emir Ahmed" class="logo-img">
         </a>
       </div>
 
       <div class="topbar-right">
         <a href="#iletisim" class="nav-cta">İletişim</a>
-        <button class="theme-btn" id="themeToggle" type="button" aria-label="Tema Değiştir" title="Tema Değiştir">
-          <span class="theme-icon--sun" aria-hidden="true">☀</span>
-          <span class="theme-icon--moon" aria-hidden="true">☾</span>
-        </button>
         <button class="burger" id="burgerBtn" type="button" aria-label="Menüyü aç" aria-expanded="false" aria-controls="mobileMenu">
           <span></span>
           <span></span>
@@ -115,17 +99,17 @@
     <section class="hero" id="top">
       <div class="hero-slides" aria-hidden="true">
         <img src="images/cankiri-tuzfest-drift-therapy-16-08-2026/drift_6.jpg" alt="" class="hero-slide is-active" data-caption="Çankırı Tuzfest Drift Therapy · 16.08.2026" fetchpriority="high">
-        <img src="images/thk-anka-vs-esogu-silverbacks-05-12-2026/amf_44.jpg" alt="" class="hero-slide" data-caption="THK Anka vs ESOGÜ Silverbacks · 05.12.2026" loading="lazy">
-        <img src="images/SHG%20Airshow%202026/air_01.jpg" alt="" class="hero-slide" data-caption="SHG Airshow · 2026" loading="lazy">
-        <img src="images/Hacettepe%20Red%20Deers%20vs%20Gazi%20Warriors%2028.03.2026/amf_01.jpg" alt="" class="hero-slide" data-caption="Hacettepe Red Deers vs Gazi Warriors · 28.03.2026" loading="lazy">
+        <img src="images/thk-anka-vs-esogu-silverbacks-05-12-2026/amf_44.jpg" alt="" class="hero-slide" data-caption="THK Anka vs ESOGÜ Silverbacks · 05.12.2026" decoding="async">
+        <img src="images/SHG%20Airshow%202026/air_01.jpg" alt="" class="hero-slide" data-caption="SHG Airshow · 2026" decoding="async">
+        <img src="images/Hacettepe%20Red%20Deers%20vs%20Gazi%20Warriors%2028.03.2026/amf_01.jpg" alt="" class="hero-slide" data-caption="Hacettepe Red Deers vs Gazi Warriors · 28.03.2026" decoding="async">
       </div>
       <div class="hero-scrim" aria-hidden="true"></div>
 
       <div class="wrap hero-content">
         <div class="hero-grid">
           <div class="hero-copy">
-            <span class="hero-eyebrow">Ankara Spor Fotoğrafçısı</span>
-            <h1 class="hero-title">Hızı Dondur.<br><span>Mücadeleyi Hisset.</span></h1>
+            <span class="hero-eyebrow">Ankara &middot; Spor &amp; Aksiyon</span>
+            <h1 class="hero-title">Emir Ahmed</h1>
             <p class="hero-desc">
               Sahadaki son saniye sayısından asfalttaki lastik dumanına kadar; geri gelmeyecek o saf enerjinin ve adrenalin anının peşindeyim.
             </p>
@@ -502,8 +486,7 @@
               Bugüne kadar hayatım hep sporla iç içe geçti. Yüzme, tenis, basketbol, futbol ve nihayetinde çizgi oyuncusu olarak sahaya çıktığım Amerikan futbolu... Yıllarca bir sporcu olarak ter dökerek, direkt içinde bulunduğum &ldquo;an&rdquo;lar bunlar. Sınırların zorlandığı her yerde, o dinamizmi ve hızı dondurarak hikayeleştirmeyi amaçlıyorum.
             </p>
             <div class="about-sig">
-              <img src="images/logo-light-hq.png" alt="Emir Ahmed İmza" class="logo-img logo-img--light" loading="lazy">
-              <img src="images/logo-dark-hq.png" alt="Emir Ahmed İmza" class="logo-img logo-img--dark" loading="lazy">
+              <img src="images/logo-dark-hq.png" alt="Emir Ahmed İmza" class="logo-img" loading="lazy">
             </div>
             <dl class="about-facts">
               <div class="fact">
@@ -515,6 +498,21 @@
                 <dd>Uzmanlık Alanı</dd>
               </div>
             </dl>
+          </div>
+        </div>
+
+        <div class="workflow-strip" data-reveal>
+          <div class="workflow-item">
+            <h3 class="workflow-title">Hızlı Teslim Süreci</h3>
+            <p class="workflow-desc">Etkinlik sonrası sosyal medya için öne çıkan ilk seçki hızlıca hazırlanır; tam galeri düzenli teslim edilir.</p>
+          </div>
+          <div class="workflow-item">
+            <h3 class="workflow-title">Yüksek Çözünürlüklü Arşiv</h3>
+            <p class="workflow-desc">Tüm kareler renk düzenlemesinden geçirilerek baskı ve dijital paylaşıma hazır online bağlantı ile iletilir.</p>
+          </div>
+          <div class="workflow-item">
+            <h3 class="workflow-title">Ankara &amp; Şehir Dışı</h3>
+            <p class="workflow-desc">Ankara içi ve anlaşmalı şehir dışı takım maçları, antrenmanlar, turnuvalar ve marka etkinlikleri.</p>
           </div>
         </div>
       </div>
@@ -594,18 +592,25 @@
               </label>
             </div>
 
-            <label class="field">
-              <span>Çekim Türü / Branş</span>
-              <select name="sport" required>
-                <option value="Amerikan Futbolu">Amerikan Futbolu</option>
-                <option value="Motor Sporları / Drift">Motor Sporları / Drift</option>
-                <option value="Havacılık">Havacılık</option>
-                <option value="Futbol">Futbol</option>
-                <option value="Basketbol">Basketbol</option>
-                <option value="Voleybol">Voleybol</option>
-                <option value="Marka / Organizasyon">Marka / Organizasyon</option>
-              </select>
-            </label>
+            <div class="form-row">
+              <label class="field">
+                <span>Çekim Türü / Branş</span>
+                <select name="sport" required>
+                  <option value="Amerikan Futbolu">Amerikan Futbolu</option>
+                  <option value="Motor Sporları / Drift">Motor Sporları / Drift</option>
+                  <option value="Havacılık">Havacılık</option>
+                  <option value="Futbol">Futbol</option>
+                  <option value="Basketbol">Basketbol</option>
+                  <option value="Voleybol">Voleybol</option>
+                  <option value="Marka / Organizasyon">Marka / Organizasyon</option>
+                </select>
+              </label>
+
+              <label class="field">
+                <span>Etkinlik Tarihi (Opsiyonel)</span>
+                <input type="date" name="event_date">
+              </label>
+            </div>
 
             <label class="field">
               <span>Mesaj</span>
@@ -623,8 +628,7 @@
   <footer class="site-foot">
     <div class="wrap foot-inner">
       <a href="#top" class="foot-brand" aria-label="Emir Ahmed">
-        <img src="images/logo-light-hq.png" alt="Emir Ahmed" class="logo-img logo-img--light" loading="lazy">
-        <img src="images/logo-dark-hq.png" alt="Emir Ahmed" class="logo-img logo-img--dark" loading="lazy">
+        <img src="images/logo-dark-hq.png" alt="Emir Ahmed" class="logo-img" loading="lazy">
       </a>
       <p class="foot-copy">&copy; 2026 Emir Ahmed. Tüm hakları saklıdır. &mdash; emirshoots.com</p>
       <div class="foot-links">
